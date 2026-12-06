@@ -1,7 +1,9 @@
 # Solo recursos temporales de CI. No reutiliza el Compose ni el volumen de desarrollo.
 services:
   db:
-    image: postgres:17.11-bookworm
+    image: ${CI_DB_IMAGE:?Etiqueta temporal requerida}
+    build:
+      context: ../postgres
     environment:
       POSTGRES_USER: jg_ci
       POSTGRES_DB: jg_ci

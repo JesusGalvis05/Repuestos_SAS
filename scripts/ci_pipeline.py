@@ -50,6 +50,7 @@ class Pipeline:
         self.images = [
             f"jg-repuestos-ci:{run_id}-test",
             f"jg-repuestos-ci:{run_id}-runtime",
+            f"jg-repuestos-ci:{run_id}-postgres",
         ]
         self.values = {}
         if self.env_file.exists():
@@ -66,6 +67,7 @@ class Pipeline:
                 "CI_JWT_SECRET": secrets.token_hex(48),
                 "CI_TEST_IMAGE": self.images[0],
                 "CI_RUNTIME_IMAGE": self.images[1],
+                "CI_DB_IMAGE": self.images[2],
             }
             self.env_file.write_text(
                 "".join(f"{k}={v}\n" for k, v in self.values.items())
@@ -148,9 +150,16 @@ class Pipeline:
         # No aceptar aprobaciones ni XML de una invocacion anterior del mismo identificador.
         for name in ("test.json", "build.json", "smoke.json", "pytest.xml"):
             (self.reports / name).unlink(missing_ok=True)
-        self.compose("build", "tests", log="01-build-tests.txt")
+        self.compose("build", "tests", "db", log="01-build-tests.txt")
         self.compose(
-            "up", "-d", "--wait", "--wait-timeout", "180", "db", log="02-db.txt"
+            "up",
+            "-d",
+            "--no-build",
+            "--wait",
+            "--wait-timeout",
+            "180",
+            "db",
+            log="02-db.txt",
         )
         result, _ = self.compose(
             "run",
@@ -177,16 +186,48 @@ class Pipeline:
 
     def build(self):
         self.require_passed("test")
-        self.compose("build", "api", log="04-build-runtime.txt")
+        self.compose("build", "api", "db", log="04-build-runtime.txt")
         _, image_id = self.command(
             ["docker", "image", "inspect", "--format", "{{.Id}}", self.images[1]],
             capture=True,
         )
-        self.record("build", "passed", image=self.images[1], image_id=image_id.strip())
+        _, db_id = self.command(
+            ["docker", "image", "inspect", "--format", "{{.Id}}", self.images[2]],
+            capture=True,
+        )
+        self.record(
+            "build",
+            "passed",
+            image=self.images[1],
+            image_id=image_id.strip(),
+            database_image=self.images[2],
+            database_image_id=db_id.strip(),
+        )
 
     def smoke(self):
         self.require_passed("test")
         self.require_passed("build")
+        build = json.loads((self.reports / "build.json").read_text())
+        for image, expected in (
+            (self.images[1], build["image_id"]),
+            (self.images[2], build["database_image_id"]),
+        ):
+            _, actual = self.command(
+                ["docker", "image", "inspect", "--format", "{{.Id}}", image],
+                capture=True,
+            )
+            if actual.strip() != expected:
+                raise RuntimeError("La imagen cambio despues de la construccion")
+        self.compose(
+            "up",
+            "-d",
+            "--no-build",
+            "--force-recreate",
+            "--wait",
+            "--wait-timeout",
+            "180",
+            "db",
+        )
         self.compose(
             "up",
             "-d",
@@ -208,6 +249,16 @@ class Pipeline:
         self.compose(
             "exec", "-T", "api", "python", "-c", probe, log="06-http-smoke.txt"
         )
+        for service, key in (("api", "image_id"), ("db", "database_image_id")):
+            _, container_id = self.compose("ps", "-q", service, capture=True)
+            _, actual = self.command(
+                ["docker", "inspect", "--format", "{{.Image}}", container_id.strip()],
+                capture=True,
+            )
+            if actual.strip() != build[key]:
+                raise RuntimeError(
+                    f"El contenedor {service} no usa la imagen construida"
+                )
         self.compose(
             "exec",
             "-T",
@@ -243,6 +294,11 @@ class Pipeline:
 
 
 def main():
+    # Las consolas de Windows pueden usar CP1252 y Docker emitir texto Unicode.
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(errors="backslashreplace")
+    if hasattr(sys.stderr, "reconfigure"):
+        sys.stderr.reconfigure(errors="backslashreplace")
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("stage", choices=["test", "build", "smoke", "cleanup"])
     parser.add_argument("--run-id", default=os.environ.get("CI_RUN_ID"))
