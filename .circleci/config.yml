@@ -6,7 +6,7 @@ jobs:
   validar-contenedores:
     machine:
       image: ubuntu-2404:current
-    resource_class: small
+    resource_class: medium
     environment:
       CI_RUN_ID: circle-${CIRCLE_BUILD_NUM}
     steps:
