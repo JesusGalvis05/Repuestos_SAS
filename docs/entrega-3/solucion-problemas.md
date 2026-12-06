@@ -24,6 +24,7 @@ Los cinco primeros ya tienen evidencia en las correcciones anteriores:
 - **Prevención:** validar la combinación de executor, imagen y clase en la
   referencia vigente de CircleCI antes de publicar la configuración.
 - **Evidencia:** pipeline 1 y commit `371583b` en la rama `entrega-3`.
+  La ejecución fallida está registrada en [CircleCI pipeline 2](https://app.circleci.com/pipelines/gh/JesusGalvis05/Repuestos_SAS/2/details?useNewPipelines=true).
 
 ### 7. `CI_RUN_ID` recibido literalmente
 
@@ -38,8 +39,9 @@ Los cinco primeros ya tienen evidencia en las correcciones anteriores:
   en el reporte JSON.
 - **Prevención:** inicializar variables derivadas en un paso de shell y
   comprobarlas antes de ejecutar las etapas.
-- **Evidencia:** pipeline 2, registro de pruebas enlazado por el usuario y
-  configuración `.circleci/config.yml` de esta corrección.
+- **Evidencia:** pipeline 2, [registro de pruebas](https://app.circleci.com/pipelines/gh/JesusGalvis05/Repuestos_SAS/2/workflows/d2743507-a2dc-4e89-b08d-f68c6fc5fc99/jobs/2/parallel-runs/0/steps/0-103)
+  y configuración `.circleci/config.yml` de esta corrección. La ejecución
+  corregida posterior debe añadirse aquí cuando Work entregue su enlace real.
 
 Para cada caso completar síntoma, causa, solución, prevención, evidencia y
 commit desde los archivos de `docs/correcciones-entregas-1-2/`.
