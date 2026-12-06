@@ -1,0 +1,14 @@
+time="2026-12-06T14:02:17-05:00" level=warning msg="Found orphan containers (jg-ci-revision-20261206b-tests) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+ Container jg-ci-revision-20261206b-db-1 Running 
+ Container jg-ci-revision-20261206b-api-1 Creating 
+ Container jg-ci-revision-20261206b-api-1 Created 
+ Container jg-ci-revision-20261206b-db-1 Waiting 
+ Container jg-ci-revision-20261206b-db-1 Healthy 
+ Container jg-ci-revision-20261206b-api-1 Starting 
+ Container jg-ci-revision-20261206b-api-1 Started 
+ Container jg-ci-revision-20261206b-api-1 Waiting 
+ Container jg-ci-revision-20261206b-db-1 Waiting 
+ Container jg-ci-revision-20261206b-db-1 Healthy 
+ Container jg-ci-revision-20261206b-api-1 Healthy 
+
+Exit code: 0

@@ -1,0 +1,14 @@
+flowchart TD
+  dev[Desarrollador] --> commit[Commit y push autorizado]
+  commit --> github[Repositorio GitHub]
+  github -->|Poll SCM cada 5 minutos| jenkins[Jenkins local]
+  github -->|push o pull request| actions[GitHub Actions]
+  jenkins --> checkout[Descargar código]
+  actions --> checkout
+  checkout --> entorno[Preparar red, base y contenedor temporal]
+  entorno --> test[Pytest y reporte XML]
+  test -->|Aprueba| imagenes[Construir e inspeccionar API y PostgreSQL]
+  test -->|Falla| reportes[Conservar reportes y limpiar recursos]
+  imagenes --> humo[Prueba de humo con imágenes construidas]
+  humo --> db[(PostgreSQL temporal: db:5432)]
+  db --> reportes

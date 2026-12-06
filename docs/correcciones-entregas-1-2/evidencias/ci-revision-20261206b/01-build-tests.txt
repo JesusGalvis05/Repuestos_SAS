@@ -1,0 +1,92 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.09kB 0.0s done
+#1 DONE 0.0s
+
+#2 [db internal] load build definition from Dockerfile
+#2 transferring dockerfile: 66B done
+#2 DONE 0.0s
+
+#3 [tests internal] load build definition from Dockerfile
+#3 transferring dockerfile: 726B done
+#3 DONE 0.0s
+
+#4 [db internal] load metadata for docker.io/library/postgres:17.11-bookworm
+#4 DONE 0.0s
+
+#5 [db internal] load .dockerignore
+#5 transferring context: 54B done
+#5 DONE 0.0s
+
+#6 [db 1/1] FROM docker.io/library/postgres:17.11-bookworm
+#6 CACHED
+
+#7 [db] exporting to image
+#7 exporting layers done
+#7 writing image sha256:4e0ae7c1cf9dd01df55f3cfbafc1375b76609ae3b692df3ef9f93c7bc53a19c9 done
+#7 naming to docker.io/library/jg-repuestos-ci:revision-20261206b-postgres done
+#7 DONE 0.0s
+
+#8 [db] resolving provenance for metadata file
+#8 DONE 0.0s
+
+#9 [tests internal] load metadata for docker.io/library/python:3.12.16-slim-bookworm
+#9 DONE 0.4s
+
+#10 [tests internal] load .dockerignore
+#10 transferring context: 319B done
+#10 DONE 0.0s
+
+#11 [tests base 1/8] FROM docker.io/library/python:3.12.16-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+#11 DONE 0.0s
+
+#12 [tests internal] load build context
+#12 transferring context: 4.22kB 0.0s done
+#12 DONE 0.0s
+
+#13 [tests base 8/8] RUN groupadd --gid 10001 jg && useradd --create-home --uid 10001 --gid 10001 jg
+#13 CACHED
+
+#14 [tests base 3/8] COPY requirements.lock ./
+#14 CACHED
+
+#15 [tests base 2/8] WORKDIR /app
+#15 CACHED
+
+#16 [tests base 4/8] RUN pip install --no-cache-dir -r requirements.lock
+#16 CACHED
+
+#17 [tests base 6/8] COPY migrations ./migrations
+#17 CACHED
+
+#18 [tests base 7/8] COPY alembic.ini ./
+#18 CACHED
+
+#19 [tests test 2/4] RUN pip install --no-cache-dir -r requirements-dev.lock
+#19 CACHED
+
+#20 [tests test 1/4] COPY requirements-dev.lock ./
+#20 CACHED
+
+#21 [tests base 5/8] COPY app ./app
+#21 CACHED
+
+#22 [tests test 3/4] COPY tests ./tests
+#22 CACHED
+
+#23 [tests test 4/4] COPY pyproject.toml ./
+#23 CACHED
+
+#24 [tests] exporting to image
+#24 exporting layers done
+#24 writing image sha256:60230860a8928171410335cd6f935c197b97bcea85f029e4675ac3a79040f14a done
+#24 naming to docker.io/library/jg-repuestos-ci:revision-20261206b-test done
+#24 DONE 0.0s
+
+#25 [tests] resolving provenance for metadata file
+#25 DONE 0.0s
+ Image jg-repuestos-ci:revision-20261206b-postgres Building 
+ Image jg-repuestos-ci:revision-20261206b-test Building 
+ Image jg-repuestos-ci:revision-20261206b-test Built 
+ Image jg-repuestos-ci:revision-20261206b-postgres Built 
+
+Exit code: 0

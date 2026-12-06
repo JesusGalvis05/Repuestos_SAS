@@ -18,3 +18,4 @@ jenkins/plugins.txt text eol=lf
 # Las evidencias conservan espacios emitidos por la consola original.
 docs/entrega-1/evidencias/**/*.txt -whitespace
 docs/entrega-2/evidencias/**/*.txt -whitespace
+docs/correcciones-entregas-1-2/evidencias/**/*.txt -whitespace

@@ -1,0 +1,12 @@
+ Network jg-ci-revision-20261206b_ci-network Creating 
+ Network jg-ci-revision-20261206b_ci-network Creating 
+ Network jg-ci-revision-20261206b_ci-network Created 
+ Network jg-ci-revision-20261206b_ci-network Created 
+ Container jg-ci-revision-20261206b-db-1 Creating 
+ Container jg-ci-revision-20261206b-db-1 Created 
+ Container jg-ci-revision-20261206b-db-1 Starting 
+ Container jg-ci-revision-20261206b-db-1 Started 
+ Container jg-ci-revision-20261206b-db-1 Waiting 
+ Container jg-ci-revision-20261206b-db-1 Healthy 
+
+Exit code: 0

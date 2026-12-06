@@ -1,0 +1,19 @@
+ Container jg-ci-revision-20261206b-tests Stopping 
+ Container jg-ci-revision-20261206b-api-1 Stopping 
+ Container jg-ci-revision-20261206b-tests Stopped 
+ Container jg-ci-revision-20261206b-tests Removing 
+ Container jg-ci-revision-20261206b-tests Removed 
+ Container jg-ci-revision-20261206b-api-1 Stopped 
+ Container jg-ci-revision-20261206b-api-1 Removing 
+ Container jg-ci-revision-20261206b-api-1 Removed 
+ Container jg-ci-revision-20261206b-db-1 Stopping 
+ Container jg-ci-revision-20261206b-db-1 Stopped 
+ Container jg-ci-revision-20261206b-db-1 Removing 
+ Container jg-ci-revision-20261206b-db-1 Removed 
+ Container jg-ci-revision-20261206b-tests Stopping 
+ Container jg-ci-revision-20261206b-tests Error Error while Stopping
+ Container jg-ci-revision-20261206b-tests Removed 
+ Network jg-ci-revision-20261206b_ci-network Removing 
+ Network jg-ci-revision-20261206b_ci-network Removed 
+
+Exit code: 0
