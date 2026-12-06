@@ -13,5 +13,33 @@ Los cinco primeros ya tienen evidencia en las correcciones anteriores:
    `SCMTriggerCause`.
 5. Unicode en consola Windows; se ajustó la salida del coordinador para UTF-8.
 
+## Problemas encontrados en CircleCI
+
+### 6. `resource_class: small` incompatible con `machine`
+
+- **Síntoma:** el pipeline 1 no pudo iniciar el ejecutor.
+- **Causa:** la clase `small` no estaba disponible para la imagen `machine`
+  seleccionada.
+- **Solución:** se cambió a `resource_class: medium` en el commit `371583b`.
+- **Prevención:** validar la combinación de executor, imagen y clase en la
+  referencia vigente de CircleCI antes de publicar la configuración.
+- **Evidencia:** pipeline 1 y commit `371583b` en la rama `entrega-3`.
+
+### 7. `CI_RUN_ID` recibido literalmente
+
+- **Síntoma:** el pipeline 2 pasó la verificación de herramientas, pero
+  `ci_pipeline.py test` y `cleanup` terminaron con código 1.
+- **Causa:** la interpolación de `CIRCLE_BUILD_NUM` dentro de `environment`
+  no garantizaba expansión; el coordinador recibía un identificador con
+  caracteres no permitidos y la validación fallaba antes de crear el entorno.
+- **Solución:** se eliminó esa definición estática y se inicializa
+  `CI_RUN_ID=circle-$CIRCLE_BUILD_NUM` mediante `BASH_ENV`, con validación y
+  mensaje explícito. El coordinador ahora conserva también el mensaje de error
+  en el reporte JSON.
+- **Prevención:** inicializar variables derivadas en un paso de shell y
+  comprobarlas antes de ejecutar las etapas.
+- **Evidencia:** pipeline 2, registro de pruebas enlazado por el usuario y
+  configuración `.circleci/config.yml` de esta corrección.
+
 Para cada caso completar síntoma, causa, solución, prevención, evidencia y
 commit desde los archivos de `docs/correcciones-entregas-1-2/`.

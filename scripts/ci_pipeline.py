@@ -307,11 +307,24 @@ def main():
         parser.error(
             "Defina CI_RUN_ID o --run-id; use un identificador unico por ejecucion"
         )
-    pipeline = Pipeline(args.run_id)
+    pipeline = None
     try:
+        pipeline = Pipeline(args.run_id)
         getattr(pipeline, args.stage)()
-    except (RuntimeError, subprocess.SubprocessError, OSError, ET.ParseError) as error:
-        pipeline.record(args.stage, "failed", error=type(error).__name__)
+    except (
+        ValueError,
+        RuntimeError,
+        subprocess.SubprocessError,
+        OSError,
+        ET.ParseError,
+    ) as error:
+        if pipeline is not None:
+            pipeline.record(
+                args.stage,
+                "failed",
+                error=type(error).__name__,
+                error_message=str(error),
+            )
         print(f"Etapa {args.stage} fallida: {error}", file=sys.stderr)
         return 1
     return 0

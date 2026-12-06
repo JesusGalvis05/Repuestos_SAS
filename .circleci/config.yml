@@ -7,10 +7,19 @@ jobs:
     machine:
       image: ubuntu-2404:current
     resource_class: medium
-    environment:
-      CI_RUN_ID: circle-${CIRCLE_BUILD_NUM}
     steps:
       - checkout
+      - run:
+          name: Inicializar identificador de ejecución
+          command: |
+            : "${CIRCLE_BUILD_NUM:?CIRCLE_BUILD_NUM no está disponible}"
+            run_id="circle-${CIRCLE_BUILD_NUM}"
+            if [[ ! "$run_id" =~ ^[a-z0-9][a-z0-9-]{0,47}$ ]]; then
+              echo "CI_RUN_ID inválido: ${run_id}" >&2
+              exit 1
+            fi
+            printf 'export CI_RUN_ID=%q\n' "$run_id" >> "$BASH_ENV"
+            echo "CI_RUN_ID=${run_id}"
       - run:
           name: Verificar herramientas
           command: |
