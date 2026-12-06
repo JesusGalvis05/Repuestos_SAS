@@ -1,0 +1,10 @@
+{
+  "stage": "smoke",
+  "status": "passed",
+  "run_id": "jenkins-4",
+  "timestamp": "2026-12-06T19:09:11.354952+00:00",
+  "endpoints": [
+    "/api/v1/health",
+    "/api/v1/ready"
+  ]
+}

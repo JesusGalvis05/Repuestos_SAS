@@ -1,0 +1,6 @@
+﻿NAMES                   IMAGE                                STATUS                   PORTS
+jg-ci-jenkins-4-api-1   jg-repuestos-ci:jenkins-4-runtime    Up 6 seconds (healthy)   8000/tcp
+jg-ci-jenkins-4-db-1    jg-repuestos-ci:jenkins-4-postgres   Up 9 seconds (healthy)   5432/tcp
+jg-jenkins-jenkins-1    jg-repuestos-jenkins:2.580.2         Up 2 minutes (healthy)   127.0.0.1:8081->8080/tcp
+jg-repuestos-api-1      jg-repuestos-api:academic            Up 4 minutes (healthy)   127.0.0.1:8000->8000/tcp
+jg-repuestos-db-1       jg-repuestos-postgres:17.11          Up 4 minutes (healthy)   5432/tcp

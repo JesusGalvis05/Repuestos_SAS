@@ -1,0 +1,4 @@
+$ docker compose exec -T api python -m app.diagnostics create
+{"status": "passed", "operation": "create", "id": "10afefc3-c084-4892-acb1-d6078055cdeb"}
+
+Exit code: 0

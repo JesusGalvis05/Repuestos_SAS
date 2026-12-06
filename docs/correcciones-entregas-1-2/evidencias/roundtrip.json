@@ -1,0 +1,1 @@
+﻿{"status": "passed", "operation": "write-read-cleanup", "id": "5b241841-b309-4a63-9050-c8433660ece2", "host": "db", "configured_port": 5432, "server_port": 5432, "database": "jg_repuestos", "verified": ["id", "email", "full_name", "inactive", "no_roles"], "cleanup": "passed"}

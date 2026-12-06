@@ -1,0 +1,8 @@
+{
+  "stage": "cleanup",
+  "status": "passed",
+  "run_id": "jenkins-4",
+  "timestamp": "2026-12-06T19:09:12.951847+00:00",
+  "compose_exit_code": 0,
+  "image_cleanup_exit_code": 0
+}

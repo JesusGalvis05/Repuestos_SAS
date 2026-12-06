@@ -1,0 +1,601 @@
+Started by user admin
+Checking out git https://github.com/JesusGalvis05/Repuestos_SAS.git into /var/jenkins_home/jobs/JG-Repuestos/workspace@script/ffd36ec8267048645df955269414e74716d428608f323aa8dd460ac41c4d9953 to read Jenkinsfile
+The recommended git tool is: NONE
+using credential jg-github
+ > git rev-parse --resolve-git-dir /var/jenkins_home/jobs/JG-Repuestos/workspace@script/ffd36ec8267048645df955269414e74716d428608f323aa8dd460ac41c4d9953/.git # timeout=10
+Fetching changes from the remote Git repository
+ > git config remote.origin.url https://github.com/JesusGalvis05/Repuestos_SAS.git # timeout=10
+Fetching upstream changes from https://github.com/JesusGalvis05/Repuestos_SAS.git
+ > git --version # timeout=10
+ > git --version # 'git version 2.47.3'
+using GIT_ASKPASS to set credentials Lectura del repositorio JG Repuestos
+ > git fetch --tags --force --progress -- https://github.com/JesusGalvis05/Repuestos_SAS.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git rev-parse refs/remotes/origin/mejoras/entregas-1-2^{commit} # timeout=10
+ > git rev-parse mejoras/entregas-1-2^{commit} # timeout=10
+Checking out Revision 812bdb3e7b8c58f1929da17998dd609469aa73bf (refs/remotes/origin/mejoras/entregas-1-2)
+ > git config core.sparsecheckout # timeout=10
+ > git checkout -f 812bdb3e7b8c58f1929da17998dd609469aa73bf # timeout=10
+Commit message: "documentacion y pruebas"
+First time build. Skipping changelog.
+[Pipeline] Start of Pipeline
+[Pipeline] node
+Running on Jenkins in /var/jenkins_home/jobs/JG-Repuestos/workspace
+[Pipeline] {
+[Pipeline] withEnv
+[Pipeline] {
+[Pipeline] timestamps
+[Pipeline] {
+[Pipeline] timeout
+[2026-12-06T19:08:17.337Z] Timeout set to expire in 30 min
+[Pipeline] {
+[Pipeline] stage
+[Pipeline] { (Pruebas automatizadas)
+[Pipeline] deleteDir
+[Pipeline] checkout
+[2026-12-06T19:08:17.449Z] The recommended git tool is: NONE
+[2026-12-06T19:08:17.450Z] using credential jg-github
+[2026-12-06T19:08:17.453Z] Cloning the remote Git repository
+[2026-12-06T19:08:17.454Z] Cloning repository https://github.com/JesusGalvis05/Repuestos_SAS.git
+[2026-12-06T19:08:17.454Z]  > git init /var/jenkins_home/jobs/JG-Repuestos/workspace # timeout=10
+[2026-12-06T19:08:17.461Z] Fetching upstream changes from https://github.com/JesusGalvis05/Repuestos_SAS.git
+[2026-12-06T19:08:17.462Z]  > git --version # timeout=10
+[2026-12-06T19:08:17.464Z]  > git --version # 'git version 2.47.3'
+[2026-12-06T19:08:17.464Z] using GIT_ASKPASS to set credentials Lectura del repositorio JG Repuestos
+[2026-12-06T19:08:17.466Z]  > git fetch --tags --force --progress -- https://github.com/JesusGalvis05/Repuestos_SAS.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+[2026-12-06T19:08:18.745Z]  > git config remote.origin.url https://github.com/JesusGalvis05/Repuestos_SAS.git # timeout=10
+[2026-12-06T19:08:18.747Z]  > git config --add remote.origin.fetch +refs/heads/*:refs/remotes/origin/* # timeout=10
+[2026-12-06T19:08:18.753Z] Avoid second fetch
+[2026-12-06T19:08:18.753Z]  > git rev-parse refs/remotes/origin/mejoras/entregas-1-2^{commit} # timeout=10
+[2026-12-06T19:08:18.755Z]  > git rev-parse mejoras/entregas-1-2^{commit} # timeout=10
+[2026-12-06T19:08:18.758Z] Checking out Revision 812bdb3e7b8c58f1929da17998dd609469aa73bf (refs/remotes/origin/mejoras/entregas-1-2)
+[2026-12-06T19:08:18.758Z]  > git config core.sparsecheckout # timeout=10
+[2026-12-06T19:08:18.760Z]  > git checkout -f 812bdb3e7b8c58f1929da17998dd609469aa73bf # timeout=10
+[2026-12-06T19:08:18.784Z] Commit message: "documentacion y pruebas"
+[Pipeline] sh
+[2026-12-06T19:08:19.061Z] + python3 scripts/ci_pipeline.py test
+[2026-12-06T19:08:50.995Z] #1 [internal] load local bake definitions
+[2026-12-06T19:08:50.995Z] #1 reading from stdin 1.09kB done
+[2026-12-06T19:08:50.995Z] #1 DONE 0.0s
+[2026-12-06T19:08:50.995Z] 
+[2026-12-06T19:08:50.995Z] #2 [tests internal] load build definition from Dockerfile
+[2026-12-06T19:08:50.995Z] #2 transferring dockerfile: 726B done
+[2026-12-06T19:08:50.995Z] #2 DONE 0.0s
+[2026-12-06T19:08:50.995Z] 
+[2026-12-06T19:08:50.995Z] #3 [db internal] load build definition from Dockerfile
+[2026-12-06T19:08:50.995Z] #3 transferring dockerfile: 66B done
+[2026-12-06T19:08:50.995Z] #3 DONE 0.0s
+[2026-12-06T19:08:50.995Z] 
+[2026-12-06T19:08:50.995Z] #4 [db internal] load metadata for docker.io/library/postgres:17.11-bookworm
+[2026-12-06T19:08:50.995Z] #4 DONE 0.0s
+[2026-12-06T19:08:50.995Z] 
+[2026-12-06T19:08:50.995Z] #5 [db internal] load .dockerignore
+[2026-12-06T19:08:50.995Z] #5 transferring context: 54B done
+[2026-12-06T19:08:50.995Z] #5 DONE 0.0s
+[2026-12-06T19:08:50.995Z] 
+[2026-12-06T19:08:50.995Z] #6 [db 1/1] FROM docker.io/library/postgres:17.11-bookworm
+[2026-12-06T19:08:50.995Z] #6 CACHED
+[2026-12-06T19:08:50.995Z] 
+[2026-12-06T19:08:50.995Z] #7 [db] exporting to image
+[2026-12-06T19:08:50.995Z] #7 exporting layers done
+[2026-12-06T19:08:50.995Z] #7 writing image sha256:b37bf70bc646abad4142f1efceb2474a651fe9e1cb121482ab973281955ac199 done
+[2026-12-06T19:08:50.995Z] #7 naming to docker.io/library/jg-repuestos-ci:jenkins-4-postgres done
+[2026-12-06T19:08:50.995Z] #7 DONE 0.0s
+[2026-12-06T19:08:50.995Z] 
+[2026-12-06T19:08:50.995Z] #8 [db] resolving provenance for metadata file
+[2026-12-06T19:08:50.995Z] #8 DONE 0.0s
+[2026-12-06T19:08:50.995Z] 
+[2026-12-06T19:08:50.995Z] #9 [tests internal] load metadata for docker.io/library/python:3.12.16-slim-bookworm
+[2026-12-06T19:08:50.995Z] #9 DONE 0.9s
+[2026-12-06T19:08:50.996Z] 
+[2026-12-06T19:08:50.996Z] #10 [tests internal] load .dockerignore
+[2026-12-06T19:08:50.996Z] #10 transferring context: 319B 0.0s done
+[2026-12-06T19:08:50.996Z] #10 DONE 0.0s
+[2026-12-06T19:08:50.996Z] 
+[2026-12-06T19:08:50.996Z] #11 [tests base 1/8] FROM docker.io/library/python:3.12.16-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+[2026-12-06T19:08:50.996Z] #11 DONE 0.0s
+[2026-12-06T19:08:50.996Z] 
+[2026-12-06T19:08:50.996Z] #12 [tests internal] load build context
+[2026-12-06T19:08:50.996Z] #12 transferring context: 78.73kB 0.0s done
+[2026-12-06T19:08:50.996Z] #12 DONE 0.0s
+[2026-12-06T19:08:50.996Z] 
+[2026-12-06T19:08:50.996Z] #13 [tests base 2/8] WORKDIR /app
+[2026-12-06T19:08:50.996Z] #13 CACHED
+[2026-12-06T19:08:50.996Z] 
+[2026-12-06T19:08:50.996Z] #14 [tests base 3/8] COPY requirements.lock ./
+[2026-12-06T19:08:50.996Z] #14 DONE 0.0s
+[2026-12-06T19:08:50.996Z] 
+[2026-12-06T19:08:50.996Z] #15 [tests base 4/8] RUN pip install --no-cache-dir -r requirements.lock
+[2026-12-06T19:08:50.996Z] #15 1.440 Collecting alembic==1.20.1 (from -r requirements.lock (line 2))
+[2026-12-06T19:08:50.996Z] #15 1.769   Downloading alembic-1.20.1-py3-none-any.whl.metadata (7.3 kB)
+[2026-12-06T19:08:50.996Z] #15 1.842 Collecting annotated-doc==0.0.5 (from -r requirements.lock (line 3))
+[2026-12-06T19:08:50.996Z] #15 1.913   Downloading annotated_doc-0.0.5-py3-none-any.whl.metadata (6.5 kB)
+[2026-12-06T19:08:50.996Z] #15 1.992 Collecting annotated-types==0.8.0 (from -r requirements.lock (line 4))
+[2026-12-06T19:08:50.996Z] #15 2.063   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+[2026-12-06T19:08:50.996Z] #15 2.164 Collecting anyio==4.16.0 (from -r requirements.lock (line 5))
+[2026-12-06T19:08:50.996Z] #15 2.236   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+[2026-12-06T19:08:50.996Z] #15 2.332 Collecting argon2-cffi==25.1.0 (from -r requirements.lock (line 6))
+[2026-12-06T19:08:50.996Z] #15 2.401   Downloading argon2_cffi-25.1.0-py3-none-any.whl.metadata (4.1 kB)
+[2026-12-06T19:08:50.996Z] #15 2.491 Collecting argon2-cffi-bindings==26.1.0 (from -r requirements.lock (line 7))
+[2026-12-06T19:08:50.996Z] #15 2.564   Downloading argon2_cffi_bindings-26.1.0-cp310-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (7.5 kB)
+[2026-12-06T19:08:50.996Z] #15 2.835 Collecting cffi==2.1.1 (from -r requirements.lock (line 8))
+[2026-12-06T19:08:50.996Z] #15 2.904   Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+[2026-12-06T19:08:50.996Z] #15 2.983 Collecting click==8.5.1 (from -r requirements.lock (line 9))
+[2026-12-06T19:08:50.996Z] #15 3.056   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+[2026-12-06T19:08:50.996Z] #15 3.133 Collecting dnspython==2.9.2 (from -r requirements.lock (line 10))
+[2026-12-06T19:08:50.996Z] #15 3.205   Downloading dnspython-2.9.2-py3-none-any.whl.metadata (5.8 kB)
+[2026-12-06T19:08:50.996Z] #15 3.290 Collecting email-validator==2.3.0 (from -r requirements.lock (line 11))
+[2026-12-06T19:08:50.996Z] #15 3.362   Downloading email_validator-2.3.0-py3-none-any.whl.metadata (26 kB)
+[2026-12-06T19:08:50.996Z] #15 3.495 Collecting fastapi==0.162.2 (from -r requirements.lock (line 12))
+[2026-12-06T19:08:50.996Z] #15 3.581   Downloading fastapi-0.162.2-py3-none-any.whl.metadata (27 kB)
+[2026-12-06T19:08:50.996Z] #15 3.844 Collecting greenlet==3.5.6 (from -r requirements.lock (line 13))
+[2026-12-06T19:08:50.996Z] #15 3.915   Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+[2026-12-06T19:08:50.996Z] #15 3.992 Collecting h11==0.16.0 (from -r requirements.lock (line 14))
+[2026-12-06T19:08:50.996Z] #15 4.064   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+[2026-12-06T19:08:50.996Z] #15 4.159 Collecting httptools==0.9.0 (from -r requirements.lock (line 15))
+[2026-12-06T19:08:50.996Z] #15 4.229   Downloading httptools-0.9.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (3.5 kB)
+[2026-12-06T19:08:50.996Z] #15 4.309 Collecting idna==3.20 (from -r requirements.lock (line 16))
+[2026-12-06T19:08:50.996Z] #15 4.377   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+[2026-12-06T19:08:50.996Z] #15 4.463 Collecting mako==1.4.3 (from -r requirements.lock (line 17))
+[2026-12-06T19:08:50.996Z] #15 4.532   Downloading mako-1.4.3-py3-none-any.whl.metadata (2.9 kB)
+[2026-12-06T19:08:50.996Z] #15 4.641 Collecting markupsafe==3.0.4 (from -r requirements.lock (line 18))
+[2026-12-06T19:08:50.996Z] #15 4.711   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+[2026-12-06T19:08:50.997Z] #15 4.795 Collecting opentelemetry-api==1.45.2 (from -r requirements.lock (line 19))
+[2026-12-06T19:08:50.997Z] #15 4.865   Downloading opentelemetry_api-1.45.2-py3-none-any.whl.metadata (1.4 kB)
+[2026-12-06T19:08:50.997Z] #15 4.966 Collecting psycopg==3.3.8 (from -r requirements.lock (line 20))
+[2026-12-06T19:08:50.997Z] #15 5.042   Downloading psycopg-3.3.8-py3-none-any.whl.metadata (4.4 kB)
+[2026-12-06T19:08:50.997Z] #15 5.236 Collecting psycopg-binary==3.3.8 (from -r requirements.lock (line 21))
+[2026-12-06T19:08:50.997Z] #15 5.310   Downloading psycopg_binary-3.3.8-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.7 kB)
+[2026-12-06T19:08:50.997Z] #15 5.385 Collecting pwdlib==0.3.1 (from -r requirements.lock (line 22))
+[2026-12-06T19:08:50.997Z] #15 5.455   Downloading pwdlib-0.3.1-py3-none-any.whl.metadata (5.6 kB)
+[2026-12-06T19:08:50.997Z] #15 5.530 Collecting pycparser==3.12 (from -r requirements.lock (line 23))
+[2026-12-06T19:08:50.997Z] #15 5.598   Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+[2026-12-06T19:08:50.997Z] #15 5.752 Collecting pydantic==2.14.3 (from -r requirements.lock (line 24))
+[2026-12-06T19:08:50.997Z] #15 5.830   Downloading pydantic-2.14.3-py3-none-any.whl.metadata (141 kB)
+[2026-12-06T19:08:50.997Z] #15 6.599 Collecting pydantic-core==2.50.4 (from -r requirements.lock (line 25))
+[2026-12-06T19:08:50.997Z] #15 6.672   Downloading pydantic_core-2.50.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+[2026-12-06T19:08:50.997Z] #15 6.760 Collecting pydantic-settings==2.16.2 (from -r requirements.lock (line 26))
+[2026-12-06T19:08:50.997Z] #15 6.847   Downloading pydantic_settings-2.16.2-py3-none-any.whl.metadata (4.0 kB)
+[2026-12-06T19:08:50.997Z] #15 6.935 Collecting pyjwt==2.15.1 (from -r requirements.lock (line 27))
+[2026-12-06T19:08:50.997Z] #15 7.025   Downloading pyjwt-2.15.1-py3-none-any.whl.metadata (3.5 kB)
+[2026-12-06T19:08:50.997Z] #15 7.102 Collecting python-dotenv==1.2.4 (from -r requirements.lock (line 28))
+[2026-12-06T19:08:50.997Z] #15 7.170   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+[2026-12-06T19:08:50.997Z] #15 7.273 Collecting pyyaml==6.0.3 (from -r requirements.lock (line 29))
+[2026-12-06T19:08:50.997Z] #15 7.347   Downloading pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.4 kB)
+[2026-12-06T19:08:50.997Z] #15 7.769 Collecting sqlalchemy==2.0.57 (from -r requirements.lock (line 30))
+[2026-12-06T19:08:50.997Z] #15 7.840   Downloading sqlalchemy-2.0.57-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (9.6 kB)
+[2026-12-06T19:08:50.997Z] #15 7.947 Collecting starlette==1.10.0 (from -r requirements.lock (line 31))
+[2026-12-06T19:08:50.997Z] #15 8.019   Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+[2026-12-06T19:08:50.997Z] #15 8.103 Collecting typing-extensions==4.16.0 (from -r requirements.lock (line 32))
+[2026-12-06T19:08:50.997Z] #15 8.172   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+[2026-12-06T19:08:50.997Z] #15 8.247 Collecting typing-inspection==0.4.5 (from -r requirements.lock (line 33))
+[2026-12-06T19:08:50.997Z] #15 8.319   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+[2026-12-06T19:08:50.997Z] #15 8.397 Collecting tzdata==2026.6 (from -r requirements.lock (line 34))
+[2026-12-06T19:08:50.997Z] #15 8.469   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+[2026-12-06T19:08:50.997Z] #15 8.560 Collecting uvicorn==0.54.0 (from -r requirements.lock (line 35))
+[2026-12-06T19:08:50.997Z] #15 8.634   Downloading uvicorn-0.54.0-py3-none-any.whl.metadata (6.6 kB)
+[2026-12-06T19:08:50.997Z] #15 8.763 Collecting watchfiles==1.3.0 (from -r requirements.lock (line 36))
+[2026-12-06T19:08:50.997Z] #15 8.857   Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
+[2026-12-06T19:08:50.997Z] #15 9.027 Collecting websockets==17.4 (from -r requirements.lock (line 37))
+[2026-12-06T19:08:50.997Z] #15 9.098   Downloading websockets-17.4-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.3 kB)
+[2026-12-06T19:08:50.997Z] #15 9.301 Downloading alembic-1.20.1-py3-none-any.whl (270 kB)
+[2026-12-06T19:08:50.997Z] #15 9.458 Downloading annotated_doc-0.0.5-py3-none-any.whl (5.3 kB)
+[2026-12-06T19:08:50.997Z] #15 9.529 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+[2026-12-06T19:08:50.997Z] #15 9.602 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+[2026-12-06T19:08:50.997Z] #15 9.698 Downloading argon2_cffi-25.1.0-py3-none-any.whl (14 kB)
+[2026-12-06T19:08:50.997Z] #15 9.770 Downloading argon2_cffi_bindings-26.1.0-cp310-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (26 kB)
+[2026-12-06T19:08:50.997Z] #15 9.847 Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
+[2026-12-06T19:08:50.997Z] #15 9.951 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+[2026-12-06T19:08:50.997Z] #15 10.03 Downloading dnspython-2.9.2-py3-none-any.whl (360 kB)
+[2026-12-06T19:08:50.997Z] #15 10.14 Downloading email_validator-2.3.0-py3-none-any.whl (35 kB)
+[2026-12-06T19:08:50.998Z] #15 10.22 Downloading fastapi-0.162.2-py3-none-any.whl (151 kB)
+[2026-12-06T19:08:50.998Z] #15 10.31 Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (621 kB)
+[2026-12-06T19:08:50.998Z] #15 10.36    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 621.4/621.4 kB 10.4 MB/s eta 0:00:00
+[2026-12-06T19:08:50.998Z] #15 10.44 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+[2026-12-06T19:08:50.998Z] #15 10.51 Downloading httptools-0.9.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (552 kB)
+[2026-12-06T19:08:50.998Z] #15 10.56    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 552.8/552.8 kB 12.8 MB/s eta 0:00:00
+[2026-12-06T19:08:50.998Z] #15 10.63 Downloading idna-3.20-py3-none-any.whl (69 kB)
+[2026-12-06T19:08:50.998Z] #15 10.71 Downloading mako-1.4.3-py3-none-any.whl (80 kB)
+[2026-12-06T19:08:50.998Z] #15 10.79 Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+[2026-12-06T19:08:50.998Z] #15 10.86 Downloading opentelemetry_api-1.45.2-py3-none-any.whl (60 kB)
+[2026-12-06T19:08:50.998Z] #15 10.95 Downloading psycopg-3.3.8-py3-none-any.whl (216 kB)
+[2026-12-06T19:08:50.998Z] #15 11.06 Downloading psycopg_binary-3.3.8-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.2 MB)
+[2026-12-06T19:08:50.998Z] #15 11.77    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.2/5.2 MB 7.3 MB/s eta 0:00:00
+[2026-12-06T19:08:50.998Z] #15 11.84 Downloading pwdlib-0.3.1-py3-none-any.whl (9.3 kB)
+[2026-12-06T19:08:50.998Z] #15 11.92 Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+[2026-12-06T19:08:50.998Z] #15 12.00 Downloading pydantic-2.14.3-py3-none-any.whl (494 kB)
+[2026-12-06T19:08:50.998Z] #15 12.11 Downloading pydantic_core-2.50.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+[2026-12-06T19:08:50.998Z] #15 12.32    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 11.9 MB/s eta 0:00:00
+[2026-12-06T19:08:50.998Z] #15 12.39 Downloading pydantic_settings-2.16.2-py3-none-any.whl (81 kB)
+[2026-12-06T19:08:50.998Z] #15 12.47 Downloading pyjwt-2.15.1-py3-none-any.whl (33 kB)
+[2026-12-06T19:08:50.998Z] #15 12.54 Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+[2026-12-06T19:08:50.998Z] #15 12.61 Downloading pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (807 kB)
+[2026-12-06T19:08:50.998Z] #15 12.68    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 807.9/807.9 kB 16.0 MB/s eta 0:00:00
+[2026-12-06T19:08:50.998Z] #15 12.76 Downloading sqlalchemy-2.0.57-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (3.5 MB)
+[2026-12-06T19:08:50.998Z] #15 13.16    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.5/3.5 MB 8.7 MB/s eta 0:00:00
+[2026-12-06T19:08:50.998Z] #15 13.23 Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+[2026-12-06T19:08:50.998Z] #15 13.30 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+[2026-12-06T19:08:50.998Z] #15 13.38 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+[2026-12-06T19:08:50.998Z] #15 13.45 Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+[2026-12-06T19:08:50.998Z] #15 13.55 Downloading uvicorn-0.54.0-py3-none-any.whl (87 kB)
+[2026-12-06T19:08:50.998Z] #15 13.63 Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (458 kB)
+[2026-12-06T19:08:50.998Z] #15 13.75 Downloading websockets-17.4-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (226 kB)
+[2026-12-06T19:08:50.998Z] #15 13.85 Installing collected packages: websockets, tzdata, typing-extensions, pyyaml, python-dotenv, pyjwt, pycparser, pwdlib, psycopg-binary, markupsafe, idna, httptools, h11, greenlet, dnspython, click, annotated-types, annotated-doc, uvicorn, typing-inspection, sqlalchemy, pydantic-core, psycopg, opentelemetry-api, mako, email-validator, cffi, anyio, watchfiles, starlette, pydantic, argon2-cffi-bindings, alembic, pydantic-settings, fastapi, argon2-cffi
+[2026-12-06T19:08:50.998Z] #15 16.49 Successfully installed alembic-1.20.1 annotated-doc-0.0.5 annotated-types-0.8.0 anyio-4.16.0 argon2-cffi-25.1.0 argon2-cffi-bindings-26.1.0 cffi-2.1.1 click-8.5.1 dnspython-2.9.2 email-validator-2.3.0 fastapi-0.162.2 greenlet-3.5.6 h11-0.16.0 httptools-0.9.0 idna-3.20 mako-1.4.3 markupsafe-3.0.4 opentelemetry-api-1.45.2 psycopg-3.3.8 psycopg-binary-3.3.8 pwdlib-0.3.1 pycparser-3.12 pydantic-2.14.3 pydantic-core-2.50.4 pydantic-settings-2.16.2 pyjwt-2.15.1 python-dotenv-1.2.4 pyyaml-6.0.3 sqlalchemy-2.0.57 starlette-1.10.0 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 uvicorn-0.54.0 watchfiles-1.3.0 websockets-17.4
+[2026-12-06T19:08:50.998Z] #15 16.49 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+[2026-12-06T19:08:50.998Z] #15 DONE 16.6s
+[2026-12-06T19:08:50.998Z] 
+[2026-12-06T19:08:50.998Z] #16 [tests base 5/8] COPY app ./app
+[2026-12-06T19:08:50.998Z] #16 DONE 0.0s
+[2026-12-06T19:08:50.998Z] 
+[2026-12-06T19:08:50.998Z] #17 [tests base 6/8] COPY migrations ./migrations
+[2026-12-06T19:08:50.998Z] #17 DONE 0.0s
+[2026-12-06T19:08:50.998Z] 
+[2026-12-06T19:08:50.998Z] #18 [tests base 7/8] COPY alembic.ini ./
+[2026-12-06T19:08:50.998Z] #18 DONE 0.0s
+[2026-12-06T19:08:50.998Z] 
+[2026-12-06T19:08:50.998Z] #19 [tests base 8/8] RUN groupadd --gid 10001 jg && useradd --create-home --uid 10001 --gid 10001 jg
+[2026-12-06T19:08:50.998Z] #19 DONE 0.1s
+[2026-12-06T19:08:50.998Z] 
+[2026-12-06T19:08:50.998Z] #20 [tests test 1/4] COPY requirements-dev.lock ./
+[2026-12-06T19:08:50.998Z] #20 DONE 0.0s
+[2026-12-06T19:08:50.998Z] 
+[2026-12-06T19:08:50.998Z] #21 [tests test 2/4] RUN pip install --no-cache-dir -r requirements-dev.lock
+[2026-12-06T19:08:50.998Z] #21 1.180 Ignoring pywin32: markers 'sys_platform == "win32"' don't match your environment
+[2026-12-06T19:08:50.998Z] #21 1.181 Requirement already satisfied: alembic==1.20.1 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 2)) (1.20.1)
+[2026-12-06T19:08:50.998Z] #21 1.182 Requirement already satisfied: annotated-doc==0.0.5 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 3)) (0.0.5)
+[2026-12-06T19:08:50.998Z] #21 1.183 Requirement already satisfied: annotated-types==0.8.0 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 4)) (0.8.0)
+[2026-12-06T19:08:50.998Z] #21 1.183 Requirement already satisfied: anyio==4.16.0 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 5)) (4.16.0)
+[2026-12-06T19:08:50.998Z] #21 1.184 Requirement already satisfied: argon2-cffi==25.1.0 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 6)) (25.1.0)
+[2026-12-06T19:08:50.998Z] #21 1.184 Requirement already satisfied: argon2-cffi-bindings==26.1.0 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 7)) (26.1.0)
+[2026-12-06T19:08:50.998Z] #21 1.185 Requirement already satisfied: cffi==2.1.1 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 8)) (2.1.1)
+[2026-12-06T19:08:50.998Z] #21 1.185 Requirement already satisfied: click==8.5.1 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 9)) (8.5.1)
+[2026-12-06T19:08:50.998Z] #21 1.186 Requirement already satisfied: dnspython==2.9.2 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 10)) (2.9.2)
+[2026-12-06T19:08:50.998Z] #21 1.186 Requirement already satisfied: email-validator==2.3.0 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 11)) (2.3.0)
+[2026-12-06T19:08:50.998Z] #21 1.187 Requirement already satisfied: fastapi==0.162.2 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 12)) (0.162.2)
+[2026-12-06T19:08:50.998Z] #21 1.187 Requirement already satisfied: greenlet==3.5.6 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 13)) (3.5.6)
+[2026-12-06T19:08:50.998Z] #21 1.188 Requirement already satisfied: h11==0.16.0 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 14)) (0.16.0)
+[2026-12-06T19:08:50.998Z] #21 1.189 Requirement already satisfied: httptools==0.9.0 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 15)) (0.9.0)
+[2026-12-06T19:08:50.998Z] #21 1.189 Requirement already satisfied: idna==3.20 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 16)) (3.20)
+[2026-12-06T19:08:50.998Z] #21 1.190 Requirement already satisfied: mako==1.4.3 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 17)) (1.4.3)
+[2026-12-06T19:08:50.998Z] #21 1.190 Requirement already satisfied: markupsafe==3.0.4 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 18)) (3.0.4)
+[2026-12-06T19:08:50.998Z] #21 1.191 Requirement already satisfied: opentelemetry-api==1.45.2 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 19)) (1.45.2)
+[2026-12-06T19:08:50.998Z] #21 1.191 Requirement already satisfied: psycopg==3.3.8 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 20)) (3.3.8)
+[2026-12-06T19:08:50.998Z] #21 1.191 Requirement already satisfied: psycopg-binary==3.3.8 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 21)) (3.3.8)
+[2026-12-06T19:08:50.998Z] #21 1.192 Requirement already satisfied: pwdlib==0.3.1 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 22)) (0.3.1)
+[2026-12-06T19:08:50.998Z] #21 1.192 Requirement already satisfied: pycparser==3.12 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 23)) (3.12)
+[2026-12-06T19:08:50.999Z] #21 1.192 Requirement already satisfied: pydantic==2.14.3 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 24)) (2.14.3)
+[2026-12-06T19:08:50.999Z] #21 1.193 Requirement already satisfied: pydantic-core==2.50.4 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 25)) (2.50.4)
+[2026-12-06T19:08:50.999Z] #21 1.193 Requirement already satisfied: pydantic-settings==2.16.2 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 26)) (2.16.2)
+[2026-12-06T19:08:50.999Z] #21 1.193 Requirement already satisfied: pyjwt==2.15.1 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 27)) (2.15.1)
+[2026-12-06T19:08:50.999Z] #21 1.193 Requirement already satisfied: python-dotenv==1.2.4 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 28)) (1.2.4)
+[2026-12-06T19:08:50.999Z] #21 1.194 Requirement already satisfied: pyyaml==6.0.3 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 29)) (6.0.3)
+[2026-12-06T19:08:50.999Z] #21 1.194 Requirement already satisfied: sqlalchemy==2.0.57 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 30)) (2.0.57)
+[2026-12-06T19:08:50.999Z] #21 1.194 Requirement already satisfied: starlette==1.10.0 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 31)) (1.10.0)
+[2026-12-06T19:08:50.999Z] #21 1.195 Requirement already satisfied: typing-extensions==4.16.0 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 32)) (4.16.0)
+[2026-12-06T19:08:50.999Z] #21 1.195 Requirement already satisfied: typing-inspection==0.4.5 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 33)) (0.4.5)
+[2026-12-06T19:08:50.999Z] #21 1.195 Requirement already satisfied: tzdata==2026.6 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 34)) (2026.6)
+[2026-12-06T19:08:50.999Z] #21 1.196 Requirement already satisfied: uvicorn==0.54.0 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 35)) (0.54.0)
+[2026-12-06T19:08:50.999Z] #21 1.196 Requirement already satisfied: watchfiles==1.3.0 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 36)) (1.3.0)
+[2026-12-06T19:08:50.999Z] #21 1.196 Requirement already satisfied: websockets==17.4 in /usr/local/lib/python3.12/site-packages (from -r /app/requirements.lock (line 37)) (17.4)
+[2026-12-06T19:08:50.999Z] #21 1.462 Collecting certifi==2026.10.23 (from -r requirements-dev.lock (line 2))
+[2026-12-06T19:08:50.999Z] #21 1.702   Downloading certifi-2026.10.23-py3-none-any.whl.metadata (2.5 kB)
+[2026-12-06T19:08:50.999Z] #21 2.036 Collecting charset-normalizer==3.5.2 (from -r requirements-dev.lock (line 3))
+[2026-12-06T19:08:50.999Z] #21 2.121   Downloading charset_normalizer-3.5.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (46 kB)
+[2026-12-06T19:08:50.999Z] #21 2.284 Collecting colorama==0.4.6 (from -r requirements-dev.lock (line 4))
+[2026-12-06T19:08:50.999Z] #21 2.359   Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+[2026-12-06T19:08:50.999Z] #21 2.479 Collecting docker==7.2.0 (from -r requirements-dev.lock (line 5))
+[2026-12-06T19:08:50.999Z] #21 2.550   Downloading docker-7.2.0-py3-none-any.whl.metadata (3.8 kB)
+[2026-12-06T19:08:50.999Z] #21 2.641 Collecting httpcore==1.0.9 (from -r requirements-dev.lock (line 6))
+[2026-12-06T19:08:50.999Z] #21 2.761   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+[2026-12-06T19:08:50.999Z] #21 2.890 Collecting httpx==0.28.1 (from -r requirements-dev.lock (line 7))
+[2026-12-06T19:08:50.999Z] #21 2.962   Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+[2026-12-06T19:08:50.999Z] #21 3.036 Collecting iniconfig==2.3.1 (from -r requirements-dev.lock (line 8))
+[2026-12-06T19:08:50.999Z] #21 3.135   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+[2026-12-06T19:08:50.999Z] #21 3.273 Collecting packaging==26.3 (from -r requirements-dev.lock (line 9))
+[2026-12-06T19:08:50.999Z] #21 3.355   Downloading packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+[2026-12-06T19:08:50.999Z] #21 3.434 Collecting pluggy==1.7.0 (from -r requirements-dev.lock (line 10))
+[2026-12-06T19:08:50.999Z] #21 3.515   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+[2026-12-06T19:08:50.999Z] #21 3.646 Collecting pygments==2.21.0 (from -r requirements-dev.lock (line 11))
+[2026-12-06T19:08:50.999Z] #21 3.727   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+[2026-12-06T19:08:50.999Z] #21 3.845 Collecting pytest==9.2.0 (from -r requirements-dev.lock (line 12))
+[2026-12-06T19:08:50.999Z] #21 3.941   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+[2026-12-06T19:08:50.999Z] #21 4.067 Collecting requests==2.34.2 (from -r requirements-dev.lock (line 14))
+[2026-12-06T19:08:50.999Z] #21 4.161   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+[2026-12-06T19:08:50.999Z] #21 4.650 Collecting ruff==0.17.4 (from -r requirements-dev.lock (line 15))
+[2026-12-06T19:08:50.999Z] #21 4.733   Downloading ruff-0.17.4-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (20 kB)
+[2026-12-06T19:08:50.999Z] #21 4.835 Collecting testcontainers==4.15.0 (from -r requirements-dev.lock (line 16))
+[2026-12-06T19:08:50.999Z] #21 4.920   Downloading testcontainers-4.15.0-py3-none-any.whl.metadata (8.9 kB)
+[2026-12-06T19:08:50.999Z] #21 5.042 Collecting urllib3==2.8.0 (from -r requirements-dev.lock (line 17))
+[2026-12-06T19:08:50.999Z] #21 5.112   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+[2026-12-06T19:08:50.999Z] #21 5.435 Collecting wrapt==2.5.2 (from -r requirements-dev.lock (line 18))
+[2026-12-06T19:08:50.999Z] #21 5.505   Downloading wrapt-2.5.2-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (7.6 kB)
+[2026-12-06T19:08:50.999Z] #21 5.669 Downloading certifi-2026.10.23-py3-none-any.whl (135 kB)
+[2026-12-06T19:08:50.999Z] #21 5.851 Downloading charset_normalizer-3.5.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (257 kB)
+[2026-12-06T19:08:50.999Z] #21 6.011 Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+[2026-12-06T19:08:50.999Z] #21 6.079 Downloading docker-7.2.0-py3-none-any.whl (148 kB)
+[2026-12-06T19:08:50.999Z] #21 6.175 Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+[2026-12-06T19:08:50.999Z] #21 6.267 Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+[2026-12-06T19:08:50.999Z] #21 6.349 Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+[2026-12-06T19:08:50.999Z] #21 6.418 Downloading packaging-26.3-py3-none-any.whl (129 kB)
+[2026-12-06T19:08:50.999Z] #21 6.515 Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+[2026-12-06T19:08:50.999Z] #21 6.588 Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+[2026-12-06T19:08:50.999Z] #21 6.872    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 4.8 MB/s eta 0:00:00
+[2026-12-06T19:08:50.999Z] #21 6.947 Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+[2026-12-06T19:08:50.999Z] #21 7.070 Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+[2026-12-06T19:08:50.999Z] #21 7.149 Downloading ruff-0.17.4-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (10.6 MB)
+[2026-12-06T19:08:50.999Z] #21 8.557    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.6/10.6 MB 7.6 MB/s eta 0:00:00
+[2026-12-06T19:08:50.999Z] #21 8.633 Downloading testcontainers-4.15.0-py3-none-any.whl (160 kB)
+[2026-12-06T19:08:50.999Z] #21 8.713 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+[2026-12-06T19:08:50.999Z] #21 8.814 Downloading wrapt-2.5.2-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (250 kB)
+[2026-12-06T19:08:50.999Z] #21 8.882 Installing collected packages: wrapt, urllib3, ruff, pygments, pluggy, packaging, iniconfig, colorama, charset-normalizer, certifi, requests, pytest, httpcore, httpx, docker, testcontainers
+[2026-12-06T19:08:50.999Z] #21 10.05 Successfully installed certifi-2026.10.23 charset-normalizer-3.5.2 colorama-0.4.6 docker-7.2.0 httpcore-1.0.9 httpx-0.28.1 iniconfig-2.3.1 packaging-26.3 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 requests-2.34.2 ruff-0.17.4 testcontainers-4.15.0 urllib3-2.8.0 wrapt-2.5.2
+[2026-12-06T19:08:50.999Z] #21 10.05 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+[2026-12-06T19:08:50.999Z] #21 DONE 10.1s
+[2026-12-06T19:08:50.999Z] 
+[2026-12-06T19:08:50.999Z] #22 [tests test 3/4] COPY tests ./tests
+[2026-12-06T19:08:50.999Z] #22 DONE 0.0s
+[2026-12-06T19:08:50.999Z] 
+[2026-12-06T19:08:50.999Z] #23 [tests test 4/4] COPY pyproject.toml ./
+[2026-12-06T19:08:50.999Z] #23 DONE 0.0s
+[2026-12-06T19:08:50.999Z] 
+[2026-12-06T19:08:50.999Z] #24 [tests] exporting to image
+[2026-12-06T19:08:50.999Z] #24 exporting layers
+[2026-12-06T19:08:50.999Z] #24 exporting layers 0.8s done
+[2026-12-06T19:08:50.999Z] #24 writing image sha256:63c36800e5b5e2dd5a69384de820f2e95bbd0595161cd2478262d87ccd515a1f done
+[2026-12-06T19:08:50.999Z] #24 naming to docker.io/library/jg-repuestos-ci:jenkins-4-test done
+[2026-12-06T19:08:50.999Z] #24 DONE 0.8s
+[2026-12-06T19:08:50.999Z] 
+[2026-12-06T19:08:50.999Z] #25 [tests] resolving provenance for metadata file
+[2026-12-06T19:08:50.999Z] #25 DONE 0.0s
+[2026-12-06T19:08:50.999Z]  Image jg-repuestos-ci:jenkins-4-test Building 
+[2026-12-06T19:08:50.999Z]  Image jg-repuestos-ci:jenkins-4-postgres Building 
+[2026-12-06T19:08:50.999Z]  Image jg-repuestos-ci:jenkins-4-postgres Built 
+[2026-12-06T19:08:50.999Z]  Image jg-repuestos-ci:jenkins-4-test Built 
+[2026-12-06T19:08:50.999Z]  Network jg-ci-jenkins-4_ci-network Creating 
+[2026-12-06T19:08:50.999Z]  Network jg-ci-jenkins-4_ci-network Creating 
+[2026-12-06T19:08:50.999Z]  Network jg-ci-jenkins-4_ci-network Created 
+[2026-12-06T19:08:50.999Z]  Network jg-ci-jenkins-4_ci-network Created 
+[2026-12-06T19:08:50.999Z]  Container jg-ci-jenkins-4-db-1 Creating 
+[2026-12-06T19:08:50.999Z]  Container jg-ci-jenkins-4-db-1 Created 
+[2026-12-06T19:08:50.999Z]  Container jg-ci-jenkins-4-db-1 Starting 
+[2026-12-06T19:08:51.000Z]  Container jg-ci-jenkins-4-db-1 Started 
+[2026-12-06T19:08:51.000Z]  Container jg-ci-jenkins-4-db-1 Waiting 
+[2026-12-06T19:08:51.000Z]  Container jg-ci-jenkins-4-db-1 Healthy 
+[2026-12-06T19:08:59.027Z] ................................                                         [100%]
+[2026-12-06T19:08:59.027Z] =============================== warnings summary ===============================
+[2026-12-06T19:08:59.027Z] ../usr/local/lib/python3.12/site-packages/fastapi/testclient.py:1
+[2026-12-06T19:08:59.027Z]   /usr/local/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+[2026-12-06T19:08:59.027Z]     from starlette.testclient import TestClient as TestClient  # noqa
+[2026-12-06T19:08:59.028Z] 
+[2026-12-06T19:08:59.028Z] -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+[2026-12-06T19:08:59.028Z] 32 passed, 1 warning in 5.00s
+[2026-12-06T19:08:59.028Z]  Container jg-ci-jenkins-4-tests Creating 
+[2026-12-06T19:08:59.028Z]  Container jg-ci-jenkins-4-tests Created 
+[2026-12-06T19:08:59.028Z] INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+[2026-12-06T19:08:59.028Z] INFO  [alembic.runtime.migration] Will assume transactional DDL.
+[2026-12-06T19:08:59.028Z] INFO  [alembic.runtime.migration] Running upgrade  -> 0001_identity, Seguridad, sesiones, RBAC y auditoría; sin usuarios ni credenciales iniciales.
+Post stage
+[Pipeline] junit
+[2026-12-06T19:08:59.107Z] Recording test results
+[2026-12-06T19:08:59.174Z] [Checks API] No suitable checks publisher found.
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Construccion de imagen)
+[Pipeline] sh
+[2026-12-06T19:08:59.496Z] + python3 scripts/ci_pipeline.py build
+[2026-12-06T19:09:00.409Z] #1 [internal] load local bake definitions
+[2026-12-06T19:09:00.409Z] #1 reading from stdin 1.09kB done
+[2026-12-06T19:09:00.409Z] #1 DONE 0.0s
+[2026-12-06T19:09:00.409Z] 
+[2026-12-06T19:09:00.409Z] #2 [api internal] load build definition from Dockerfile
+[2026-12-06T19:09:00.410Z] #2 transferring dockerfile: 726B done
+[2026-12-06T19:09:00.410Z] #2 DONE 0.0s
+[2026-12-06T19:09:00.410Z] 
+[2026-12-06T19:09:00.410Z] #3 [db internal] load build definition from Dockerfile
+[2026-12-06T19:09:00.410Z] #3 transferring dockerfile: 66B done
+[2026-12-06T19:09:00.410Z] #3 DONE 0.0s
+[2026-12-06T19:09:00.410Z] 
+[2026-12-06T19:09:00.410Z] #4 [db internal] load metadata for docker.io/library/postgres:17.11-bookworm
+[2026-12-06T19:09:00.410Z] #4 DONE 0.0s
+[2026-12-06T19:09:00.410Z] 
+[2026-12-06T19:09:00.410Z] #5 [db internal] load .dockerignore
+[2026-12-06T19:09:00.410Z] #5 transferring context: 54B done
+[2026-12-06T19:09:00.410Z] #5 DONE 0.0s
+[2026-12-06T19:09:00.410Z] 
+[2026-12-06T19:09:00.410Z] #6 [db 1/1] FROM docker.io/library/postgres:17.11-bookworm
+[2026-12-06T19:09:00.410Z] #6 CACHED
+[2026-12-06T19:09:00.410Z] 
+[2026-12-06T19:09:00.410Z] #7 [db] exporting to image
+[2026-12-06T19:09:00.410Z] #7 exporting layers done
+[2026-12-06T19:09:00.410Z] #7 writing image sha256:b37bf70bc646abad4142f1efceb2474a651fe9e1cb121482ab973281955ac199 done
+[2026-12-06T19:09:00.410Z] #7 naming to docker.io/library/jg-repuestos-ci:jenkins-4-postgres done
+[2026-12-06T19:09:00.410Z] #7 DONE 0.0s
+[2026-12-06T19:09:00.410Z] 
+[2026-12-06T19:09:00.410Z] #8 [db] resolving provenance for metadata file
+[2026-12-06T19:09:00.410Z] #8 DONE 0.0s
+[2026-12-06T19:09:00.410Z] 
+[2026-12-06T19:09:00.410Z] #9 [api internal] load metadata for docker.io/library/python:3.12.16-slim-bookworm
+[2026-12-06T19:09:00.410Z] #9 DONE 0.5s
+[2026-12-06T19:09:00.410Z] 
+[2026-12-06T19:09:00.410Z] #10 [api internal] load .dockerignore
+[2026-12-06T19:09:00.410Z] #10 transferring context: 319B done
+[2026-12-06T19:09:00.410Z] #10 DONE 0.0s
+[2026-12-06T19:09:00.410Z] 
+[2026-12-06T19:09:00.410Z] #11 [api base 1/8] FROM docker.io/library/python:3.12.16-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+[2026-12-06T19:09:00.410Z] #11 DONE 0.0s
+[2026-12-06T19:09:00.410Z] 
+[2026-12-06T19:09:00.410Z] #12 [api internal] load build context
+[2026-12-06T19:09:00.410Z] #12 transferring context: 1.38kB done
+[2026-12-06T19:09:00.410Z] #12 DONE 0.0s
+[2026-12-06T19:09:00.410Z] 
+[2026-12-06T19:09:00.410Z] #13 [api base 3/8] COPY requirements.lock ./
+[2026-12-06T19:09:00.410Z] #13 CACHED
+[2026-12-06T19:09:00.410Z] 
+[2026-12-06T19:09:00.410Z] #14 [api base 2/8] WORKDIR /app
+[2026-12-06T19:09:00.410Z] #14 CACHED
+[2026-12-06T19:09:00.410Z] 
+[2026-12-06T19:09:00.410Z] #15 [api base 7/8] COPY alembic.ini ./
+[2026-12-06T19:09:00.410Z] #15 CACHED
+[2026-12-06T19:09:00.410Z] 
+[2026-12-06T19:09:00.410Z] #16 [api base 4/8] RUN pip install --no-cache-dir -r requirements.lock
+[2026-12-06T19:09:00.410Z] #16 CACHED
+[2026-12-06T19:09:00.410Z] 
+[2026-12-06T19:09:00.410Z] #17 [api base 6/8] COPY migrations ./migrations
+[2026-12-06T19:09:00.410Z] #17 CACHED
+[2026-12-06T19:09:00.410Z] 
+[2026-12-06T19:09:00.410Z] #18 [api base 5/8] COPY app ./app
+[2026-12-06T19:09:00.411Z] #18 CACHED
+[2026-12-06T19:09:00.411Z] 
+[2026-12-06T19:09:00.411Z] #19 [api base 8/8] RUN groupadd --gid 10001 jg && useradd --create-home --uid 10001 --gid 10001 jg
+[2026-12-06T19:09:00.411Z] #19 CACHED
+[2026-12-06T19:09:00.411Z] 
+[2026-12-06T19:09:00.411Z] #20 [api] exporting to image
+[2026-12-06T19:09:00.411Z] #20 exporting layers done
+[2026-12-06T19:09:00.411Z] #20 writing image sha256:58222b6b5f0363c08e154076f6815ed72c932a38b7d22c7b36d884ddc944c013 done
+[2026-12-06T19:09:00.411Z] #20 naming to docker.io/library/jg-repuestos-ci:jenkins-4-runtime done
+[2026-12-06T19:09:00.411Z] #20 DONE 0.0s
+[2026-12-06T19:09:00.411Z] 
+[2026-12-06T19:09:00.411Z] #21 [api] resolving provenance for metadata file
+[2026-12-06T19:09:00.411Z] #21 DONE 0.0s
+[2026-12-06T19:09:00.411Z]  Image jg-repuestos-ci:jenkins-4-runtime Building 
+[2026-12-06T19:09:00.411Z]  Image jg-repuestos-ci:jenkins-4-postgres Building 
+[2026-12-06T19:09:00.411Z]  Image jg-repuestos-ci:jenkins-4-postgres Built 
+[2026-12-06T19:09:00.411Z]  Image jg-repuestos-ci:jenkins-4-runtime Built 
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Prueba de humo)
+[Pipeline] sh
+[2026-12-06T19:09:00.726Z] + python3 scripts/ci_pipeline.py smoke
+[2026-12-06T19:09:03.958Z] time="2026-12-06T19:09:00Z" level=warning msg="Found orphan containers (jg-ci-jenkins-4-tests) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+[2026-12-06T19:09:03.958Z]  Container jg-ci-jenkins-4-db-1 Recreate 
+[2026-12-06T19:09:03.958Z]  Container jg-ci-jenkins-4-db-1 Recreated 
+[2026-12-06T19:09:03.958Z]  Container jg-ci-jenkins-4-db-1 Starting 
+[2026-12-06T19:09:03.958Z]  Container jg-ci-jenkins-4-db-1 Started 
+[2026-12-06T19:09:03.958Z]  Container jg-ci-jenkins-4-db-1 Waiting 
+[2026-12-06T19:09:03.958Z]  Container jg-ci-jenkins-4-db-1 Healthy 
+[2026-12-06T19:09:10.442Z] time="2026-12-06T19:09:03Z" level=warning msg="Found orphan containers (jg-ci-jenkins-4-tests) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+[2026-12-06T19:09:10.442Z]  Container jg-ci-jenkins-4-db-1 Running 
+[2026-12-06T19:09:10.442Z]  Container jg-ci-jenkins-4-api-1 Creating 
+[2026-12-06T19:09:10.442Z]  Container jg-ci-jenkins-4-api-1 Created 
+[2026-12-06T19:09:10.442Z]  Container jg-ci-jenkins-4-db-1 Waiting 
+[2026-12-06T19:09:10.442Z]  Container jg-ci-jenkins-4-db-1 Healthy 
+[2026-12-06T19:09:10.442Z]  Container jg-ci-jenkins-4-api-1 Starting 
+[2026-12-06T19:09:10.442Z]  Container jg-ci-jenkins-4-api-1 Started 
+[2026-12-06T19:09:10.442Z]  Container jg-ci-jenkins-4-db-1 Waiting 
+[2026-12-06T19:09:10.442Z]  Container jg-ci-jenkins-4-api-1 Waiting 
+[2026-12-06T19:09:10.442Z]  Container jg-ci-jenkins-4-db-1 Healthy 
+[2026-12-06T19:09:10.442Z]  Container jg-ci-jenkins-4-api-1 Healthy 
+[2026-12-06T19:09:10.442Z] {"health": {"status": "ok", "service": "jg-repuestos", "phase": 1}, "ready": {"status": "ready"}}
+[2026-12-06T19:09:11.786Z] {"status": "passed", "operation": "write-read-cleanup", "id": "76db426e-d931-473e-ac93-5e648454029d", "host": "db", "configured_port": 5432, "server_port": 5432, "database": "jg_ci", "verified": ["id", "email", "full_name", "inactive", "no_roles"], "cleanup": "passed"}
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Declarative: Post Actions)
+[Pipeline] script
+[Pipeline] {
+[Pipeline] sh
+[2026-12-06T19:09:12.256Z] + python3 scripts/ci_pipeline.py cleanup
+[2026-12-06T19:09:12.256Z] db-1  | The files belonging to this database system will be owned by user "postgres".
+[2026-12-06T19:09:12.256Z] db-1  | This user must also own the server process.
+[2026-12-06T19:09:12.256Z] db-1  | 
+[2026-12-06T19:09:12.256Z] db-1  | The database cluster will be initialized with locale "en_US.utf8".
+[2026-12-06T19:09:12.256Z] db-1  | The default database encoding has accordingly been set to "UTF8".
+[2026-12-06T19:09:12.256Z] db-1  | The default text search configuration will be set to "english".
+[2026-12-06T19:09:12.256Z] db-1  | 
+[2026-12-06T19:09:12.256Z] db-1  | Data page checksums are disabled.
+[2026-12-06T19:09:12.256Z] db-1  | 
+[2026-12-06T19:09:12.256Z] db-1  | fixing permissions on existing directory /var/lib/postgresql/data ... ok
+[2026-12-06T19:09:12.256Z] db-1  | creating subdirectories ... ok
+[2026-12-06T19:09:12.256Z] db-1  | selecting dynamic shared memory implementation ... posix
+[2026-12-06T19:09:12.256Z] db-1  | selecting default "max_connections" ... 100
+[2026-12-06T19:09:12.256Z] db-1  | selecting default "shared_buffers" ... 128MB
+[2026-12-06T19:09:12.256Z] db-1  | selecting default time zone ... Etc/UTC
+[2026-12-06T19:09:12.256Z] db-1  | creating configuration files ... ok
+[2026-12-06T19:09:12.256Z] db-1  | running bootstrap script ... ok
+[2026-12-06T19:09:12.256Z] db-1  | performing post-bootstrap initialization ... ok
+[2026-12-06T19:09:12.256Z] db-1  | syncing data to disk ... ok
+[2026-12-06T19:09:12.256Z] db-1  | 
+[2026-12-06T19:09:12.256Z] db-1  | 
+[2026-12-06T19:09:12.256Z] db-1  | Success. You can now start the database server using:
+[2026-12-06T19:09:12.256Z] db-1  | 
+[2026-12-06T19:09:12.256Z] db-1  |     pg_ctl -D /var/lib/postgresql/data -l logfile start
+[2026-12-06T19:09:12.256Z] db-1  | 
+[2026-12-06T19:09:12.256Z] db-1  | initdb: warning: enabling "trust" authentication for local connections
+[2026-12-06T19:09:12.256Z] db-1  | initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+[2026-12-06T19:09:12.256Z] db-1  | waiting for server to start....2026-12-06 19:09:01.192 UTC [49] LOG:  starting PostgreSQL 17.11 (Debian 17.11-1.pgdg12+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+[2026-12-06T19:09:12.256Z] db-1  | 2026-12-06 19:09:01.194 UTC [49] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+[2026-12-06T19:09:12.256Z] db-1  | 2026-12-06 19:09:01.195 UTC [52] LOG:  database system was shut down at 2026-12-06 19:09:01 UTC
+[2026-12-06T19:09:12.256Z] db-1  | 2026-12-06 19:09:01.197 UTC [49] LOG:  database system is ready to accept connections
+[2026-12-06T19:09:12.256Z] db-1  |  done
+[2026-12-06T19:09:12.256Z] db-1  | server started
+[2026-12-06T19:09:12.256Z] db-1  | CREATE DATABASE
+[2026-12-06T19:09:12.256Z] db-1  | 
+[2026-12-06T19:09:12.256Z] db-1  | 
+[2026-12-06T19:09:12.256Z] db-1  | /usr/local/bin/docker-entrypoint.sh: ignoring /docker-entrypoint-initdb.d/*
+[2026-12-06T19:09:12.256Z] api-1  | INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+[2026-12-06T19:09:12.256Z] api-1  | INFO  [alembic.runtime.migration] Will assume transactional DDL.
+[2026-12-06T19:09:12.256Z] api-1  | INFO  [alembic.runtime.migration] Running upgrade  -> 0001_identity, Seguridad, sesiones, RBAC y auditoría; sin usuarios ni credenciales iniciales.
+[2026-12-06T19:09:12.256Z] api-1  | INFO:     Started server process [1]
+[2026-12-06T19:09:12.256Z] api-1  | INFO:     Waiting for application startup.
+[2026-12-06T19:09:12.256Z] api-1  | INFO:     Application startup complete.
+[2026-12-06T19:09:12.256Z] api-1  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+[2026-12-06T19:09:12.256Z] db-1   | 
+[2026-12-06T19:09:12.256Z] db-1   | waiting for server to shut down....2026-12-06 19:09:01.339 UTC [49] LOG:  received fast shutdown request
+[2026-12-06T19:09:12.256Z] db-1   | 2026-12-06 19:09:01.339 UTC [49] LOG:  aborting any active transactions
+[2026-12-06T19:09:12.256Z] db-1   | 2026-12-06 19:09:01.340 UTC [49] LOG:  background worker "logical replication launcher" (PID 55) exited with exit code 1
+[2026-12-06T19:09:12.256Z] db-1   | 2026-12-06 19:09:01.340 UTC [50] LOG:  shutting down
+[2026-12-06T19:09:12.256Z] db-1   | 2026-12-06 19:09:01.340 UTC [50] LOG:  checkpoint starting: shutdown immediate
+[2026-12-06T19:09:12.256Z] db-1   | 2026-12-06 19:09:01.343 UTC [50] LOG:  checkpoint complete: wrote 921 buffers (5.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.003 s, sync=0.001 s, total=0.004 s; sync files=301, longest=0.001 s, average=0.000 s; distance=4238 kB, estimate=4238 kB; lsn=0/190A9B8, redo lsn=0/190A9B8
+[2026-12-06T19:09:12.256Z] db-1   | 2026-12-06 19:09:01.346 UTC [49] LOG:  database system is shut down
+[2026-12-06T19:09:12.256Z] db-1   |  done
+[2026-12-06T19:09:12.256Z] db-1   | server stopped
+[2026-12-06T19:09:12.256Z] db-1   | 
+[2026-12-06T19:09:12.257Z] db-1   | PostgreSQL init process complete; ready for start up.
+[2026-12-06T19:09:12.257Z] db-1   | 
+[2026-12-06T19:09:12.257Z] db-1   | 2026-12-06 19:09:01.451 UTC [1] LOG:  starting PostgreSQL 17.11 (Debian 17.11-1.pgdg12+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+[2026-12-06T19:09:12.257Z] db-1   | 2026-12-06 19:09:01.451 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+[2026-12-06T19:09:12.257Z] db-1   | 2026-12-06 19:09:01.451 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+[2026-12-06T19:09:12.257Z] db-1   | 2026-12-06 19:09:01.454 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+[2026-12-06T19:09:12.257Z] db-1   | 2026-12-06 19:09:01.455 UTC [65] LOG:  database system was shut down at 2026-12-06 19:09:01 UTC
+[2026-12-06T19:09:12.257Z] db-1   | 2026-12-06 19:09:01.457 UTC [1] LOG:  database system is ready to accept connections
+[2026-12-06T19:09:13.168Z]  Container jg-ci-jenkins-4-api-1 Stopping 
+[2026-12-06T19:09:13.168Z]  Container jg-ci-jenkins-4-tests Stopping 
+[2026-12-06T19:09:13.168Z]  Container jg-ci-jenkins-4-tests Stopped 
+[2026-12-06T19:09:13.168Z]  Container jg-ci-jenkins-4-tests Removing 
+[2026-12-06T19:09:13.168Z]  Container jg-ci-jenkins-4-tests Removed 
+[2026-12-06T19:09:13.168Z]  Container jg-ci-jenkins-4-api-1 Stopped 
+[2026-12-06T19:09:13.168Z]  Container jg-ci-jenkins-4-api-1 Removing 
+[2026-12-06T19:09:13.168Z]  Container jg-ci-jenkins-4-api-1 Removed 
+[2026-12-06T19:09:13.168Z]  Container jg-ci-jenkins-4-db-1 Stopping 
+[2026-12-06T19:09:13.168Z]  Container jg-ci-jenkins-4-db-1 Stopped 
+[2026-12-06T19:09:13.168Z]  Container jg-ci-jenkins-4-db-1 Removing 
+[2026-12-06T19:09:13.168Z]  Container jg-ci-jenkins-4-db-1 Removed 
+[2026-12-06T19:09:13.168Z]  Container jg-ci-jenkins-4-tests Stopping 
+[2026-12-06T19:09:13.168Z]  Container jg-ci-jenkins-4-tests Error Error while Stopping
+[2026-12-06T19:09:13.168Z]  Container jg-ci-jenkins-4-tests Removed 
+[2026-12-06T19:09:13.168Z]  Network jg-ci-jenkins-4_ci-network Removing 
+[2026-12-06T19:09:13.168Z]  Network jg-ci-jenkins-4_ci-network Removed 
+[2026-12-06T19:09:13.168Z] Untagged: jg-repuestos-ci:jenkins-4-test
+[2026-12-06T19:09:13.168Z] Deleted: sha256:63c36800e5b5e2dd5a69384de820f2e95bbd0595161cd2478262d87ccd515a1f
+[2026-12-06T19:09:13.168Z] Untagged: jg-repuestos-ci:jenkins-4-runtime
+[2026-12-06T19:09:13.168Z] Deleted: sha256:58222b6b5f0363c08e154076f6815ed72c932a38b7d22c7b36d884ddc944c013
+[2026-12-06T19:09:13.168Z] Untagged: jg-repuestos-ci:jenkins-4-postgres
+[2026-12-06T19:09:13.168Z] Deleted: sha256:b37bf70bc646abad4142f1efceb2474a651fe9e1cb121482ab973281955ac199
+[Pipeline] archiveArtifacts
+[2026-12-06T19:09:13.226Z] Archiving artifacts
+[Pipeline] }
+[Pipeline] // script
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] }
+[Pipeline] // timeout
+[Pipeline] }
+[Pipeline] // timestamps
+[Pipeline] }
+[Pipeline] // withEnv
+[Pipeline] }
+[Pipeline] // node
+[Pipeline] End of Pipeline
+Finished: SUCCESS

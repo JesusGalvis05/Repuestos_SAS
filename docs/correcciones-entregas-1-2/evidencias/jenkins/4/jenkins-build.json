@@ -1,0 +1,40 @@
+{
+  "number": 4,
+  "building": false,
+  "result": "SUCCESS",
+  "url": "http://localhost:8081/job/JG-Repuestos/4/",
+  "duration": 59333,
+  "stages": [
+    {
+      "id": "12",
+      "name": "Pruebas automatizadas",
+      "status": "SUCCESS",
+      "durationMillis": 41830
+    },
+    {
+      "id": "20",
+      "name": "Construccion de imagen",
+      "status": "SUCCESS",
+      "durationMillis": 1222
+    },
+    {
+      "id": "25",
+      "name": "Prueba de humo",
+      "status": "SUCCESS",
+      "durationMillis": 11356
+    },
+    {
+      "id": "30",
+      "name": "Declarative: Post Actions",
+      "status": "SUCCESS",
+      "durationMillis": 1452
+    }
+  ],
+  "head_sha": "812bdb3e7b8c58f1929da17998dd609469aa73bf",
+  "tests": {
+    "totalCount": 32,
+    "failCount": 0,
+    "skipCount": 0
+  },
+  "skipped_stages": []
+}

@@ -1,0 +1,93 @@
+{
+  "run_id": 47689492031,
+  "name": "CI - Entrega 2",
+  "url": "https://github.com/JesusGalvis05/Repuestos_SAS/actions/runs/47689492031",
+  "head_sha": "812bdb3e7b8c58f1929da17998dd609469aa73bf",
+  "branch": "mejoras/entregas-1-2",
+  "event": "push",
+  "status": "completed",
+  "conclusion": "success",
+  "created_at": "2026-12-06T19:07:43Z",
+  "updated_at": "2026-12-06T19:08:55Z",
+  "jobs": [
+    {
+      "name": "pipeline",
+      "conclusion": "success",
+      "url": "https://github.com/JesusGalvis05/Repuestos_SAS/actions/runs/47689492031/job/146208464373",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run docker/setup-buildx-action@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Pruebas automatizadas",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Construccion de imagen",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Prueba de humo",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Limpiar recursos temporales",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Conservar reportes",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run docker/setup-buildx-action@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ],
+  "artifacts": [
+    {
+      "name": "entrega-2-47689492031-1",
+      "id": 16004059913
+    }
+  ],
+  "source": "API oficial de GitHub; token y URLs firmadas no conservados"
+}

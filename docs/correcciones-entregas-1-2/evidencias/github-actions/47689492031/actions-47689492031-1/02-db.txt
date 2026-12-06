@@ -1,0 +1,10 @@
+ Network jg-ci-actions-47689492031-1_ci-network  Creating
+ Network jg-ci-actions-47689492031-1_ci-network  Created
+ Container jg-ci-actions-47689492031-1-db-1  Creating
+ Container jg-ci-actions-47689492031-1-db-1  Created
+ Container jg-ci-actions-47689492031-1-db-1  Starting
+ Container jg-ci-actions-47689492031-1-db-1  Started
+ Container jg-ci-actions-47689492031-1-db-1  Waiting
+ Container jg-ci-actions-47689492031-1-db-1  Healthy
+
+Exit code: 0

@@ -1,0 +1,72 @@
+$ docker pull postgres:17.11-bookworm
+17.11-bookworm: Pulling from library/postgres
+dd051e1b8c92: Pulling fs layer
+4fd88e653359: Pulling fs layer
+41e20cc91088: Pulling fs layer
+cecd59c0f4e8: Pulling fs layer
+fe98381fbf47: Pulling fs layer
+2c502f9a0399: Pulling fs layer
+9e6067604731: Pulling fs layer
+32564e1f6308: Pulling fs layer
+80ed7b53ecf0: Pulling fs layer
+46db58682565: Pulling fs layer
+f17bd255b710: Pulling fs layer
+277e6d734690: Pulling fs layer
+f4368716ea81: Pulling fs layer
+c200e4e2b35b: Pulling fs layer
+32564e1f6308: Waiting
+80ed7b53ecf0: Waiting
+f4368716ea81: Waiting
+c200e4e2b35b: Waiting
+46db58682565: Waiting
+f17bd255b710: Waiting
+277e6d734690: Waiting
+cecd59c0f4e8: Waiting
+fe98381fbf47: Waiting
+2c502f9a0399: Waiting
+9e6067604731: Waiting
+4fd88e653359: Download complete
+41e20cc91088: Verifying Checksum
+41e20cc91088: Download complete
+dd051e1b8c92: Verifying Checksum
+dd051e1b8c92: Download complete
+cecd59c0f4e8: Verifying Checksum
+cecd59c0f4e8: Download complete
+fe98381fbf47: Verifying Checksum
+fe98381fbf47: Download complete
+2c502f9a0399: Verifying Checksum
+2c502f9a0399: Download complete
+9e6067604731: Download complete
+32564e1f6308: Verifying Checksum
+32564e1f6308: Download complete
+46db58682565: Verifying Checksum
+46db58682565: Download complete
+f17bd255b710: Verifying Checksum
+f17bd255b710: Download complete
+dd051e1b8c92: Pull complete
+4fd88e653359: Pull complete
+41e20cc91088: Pull complete
+cecd59c0f4e8: Pull complete
+80ed7b53ecf0: Verifying Checksum
+80ed7b53ecf0: Download complete
+277e6d734690: Verifying Checksum
+277e6d734690: Download complete
+f4368716ea81: Verifying Checksum
+f4368716ea81: Download complete
+fe98381fbf47: Pull complete
+2c502f9a0399: Pull complete
+9e6067604731: Pull complete
+32564e1f6308: Pull complete
+c200e4e2b35b: Verifying Checksum
+c200e4e2b35b: Download complete
+80ed7b53ecf0: Pull complete
+46db58682565: Pull complete
+f17bd255b710: Pull complete
+277e6d734690: Pull complete
+f4368716ea81: Pull complete
+c200e4e2b35b: Pull complete
+Digest: sha256:665dc7b37ac52a17e298511414c21d23ffa4e6a6ef6225b3e5d59c7afb35e994
+Status: Downloaded newer image for postgres:17.11-bookworm
+docker.io/library/postgres:17.11-bookworm
+
+Exit code: 0

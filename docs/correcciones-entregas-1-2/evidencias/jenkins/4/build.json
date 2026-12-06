@@ -1,0 +1,10 @@
+{
+  "stage": "build",
+  "status": "passed",
+  "run_id": "jenkins-4",
+  "timestamp": "2026-12-06T19:09:00.144731+00:00",
+  "image": "jg-repuestos-ci:jenkins-4-runtime",
+  "image_id": "sha256:58222b6b5f0363c08e154076f6815ed72c932a38b7d22c7b36d884ddc944c013",
+  "database_image": "jg-repuestos-ci:jenkins-4-postgres",
+  "database_image_id": "sha256:b37bf70bc646abad4142f1efceb2474a651fe9e1cb121482ab973281955ac199"
+}

@@ -1,0 +1,54 @@
+$ docker network inspect jg-network
+[
+    {
+        "Name": "jg-network",
+        "Id": "386a6ef8fb90eea99f7daa80052732e6bbaaca8574a57e7fc874b7dc2388d298",
+        "Created": "2026-12-06T19:08:30.997374503Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "172.18.0.0/16",
+                    "Gateway": "172.18.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Containers": {
+            "b4004a12ac4082d31a1521caff2a9c125eb24db13d8fa5dd795917f0ed78b6d9": {
+                "Name": "jg-repuestos-db-1",
+                "EndpointID": "ce7f1fce006b479b7efb75047b5fd5b9c9653e674b32eb0fcaf57b44afed91e6",
+                "MacAddress": "86:e9:10:6c:cb:50",
+                "IPv4Address": "172.18.0.2/16",
+                "IPv6Address": ""
+            },
+            "bf7bc735d41cf95dcb8d2c5a89234e8b0deba626a07c3b49a3bc0d209c050be3": {
+                "Name": "jg-repuestos-api-1",
+                "EndpointID": "b58ad51c95fd9cbd4131d8254bf9fcca3a96463991d351fcbeb4ede9c9a8ffe3",
+                "MacAddress": "ee:4b:29:79:cd:06",
+                "IPv4Address": "172.18.0.3/16",
+                "IPv6Address": ""
+            }
+        },
+        "Options": {},
+        "Labels": {
+            "com.docker.compose.config-hash": "f1686f33d5a754be28a8566f587cec04f8a5e237744f124b9930fb674e91c748",
+            "com.docker.compose.network": "jg-network",
+            "com.docker.compose.project": "jg-repuestos",
+            "com.docker.compose.version": "2.38.2"
+        }
+    }
+]
+
+Exit code: 0

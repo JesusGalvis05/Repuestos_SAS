@@ -1,0 +1,13 @@
+{
+  "fecha": "2026-12-06",
+  "registro_temporal": "6931dff3-313c-4be2-919e-24655c9103b5",
+  "secuencia": ["create", "docker compose up -d --no-build --force-recreate --wait db api", "read", "delete"],
+  "lectura_tras_recrear": "passed",
+  "eliminacion_controlada": "passed",
+  "host": "db",
+  "base": "jg_repuestos",
+  "volumen": "jg-repuestos_postgres_data",
+  "imagen_postgres": "jg-repuestos-postgres:17.11",
+  "api_y_db": "healthy",
+  "nota": "Se conservaron los volúmenes existentes; se eliminó únicamente el registro temporal generado."
+}

@@ -1,0 +1,10 @@
+flowchart LR
+  navegador[Navegador local] -->|127.0.0.1:8000| api[API FastAPI]
+  subgraph red[jg-network]
+    api -->|db:5432| db[(PostgreSQL 17.11)]
+    db --> volumen[(postgres_data persistente)]
+  end
+  navegador -->|127.0.0.1:8081| jenkins[Jenkins LTS]
+  jenkins --> jhome[(jenkins_home)]
+  jenkins -->|socket Docker local| docker[Motor Docker Desktop]
+  docker -->|CI aislado| temp[API y PostgreSQL temporales]

@@ -1,0 +1,191 @@
+$ docker build --target runtime --tag jg-repuestos-api:academic backend
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 726B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12.16-slim-bookworm
+#2 ...
+
+#3 [auth] library/python:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12.16-slim-bookworm
+#2 DONE 0.8s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 319B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 54.72kB done
+#5 DONE 0.0s
+
+#6 [base 1/8] FROM docker.io/library/python:3.12.16-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+#6 resolve docker.io/library/python:3.12.16-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64 done
+#6 sha256:1475c4f5b6bcb7d35e57661d6f5d7429ec4041275633c15f2b49350ac898276d 1.75kB / 1.75kB done
+#6 sha256:f4a31709c79ea38eafccf1234211e87d36625b5f9752d3df28319b43b48c0f23 5.68kB / 5.68kB done
+#6 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 0B / 28.25MB 0.1s
+#6 sha256:38f2d47d8c02a8b2c0f46dc00c861a3b89c027ec20b2e590d3450602712e0c21 0B / 3.34MB 0.1s
+#6 sha256:35c1cb66845b3aef2b1ae2be2e19f9dac3d5f1e270939a83ced7cb1824b99e8f 0B / 13.68MB 0.1s
+#6 sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64 6.55kB / 6.55kB done
+#6 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 28.25MB / 28.25MB 0.2s done
+#6 sha256:38f2d47d8c02a8b2c0f46dc00c861a3b89c027ec20b2e590d3450602712e0c21 3.34MB / 3.34MB 0.2s done
+#6 sha256:700042941e8d4889ec9caa986c482ca1b8a4f738fba14472a8af8f7f178ea8cf 0B / 248B 0.2s
+#6 extracting sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4
+#6 sha256:35c1cb66845b3aef2b1ae2be2e19f9dac3d5f1e270939a83ced7cb1824b99e8f 13.68MB / 13.68MB 0.2s done
+#6 sha256:700042941e8d4889ec9caa986c482ca1b8a4f738fba14472a8af8f7f178ea8cf 248B / 248B 0.3s done
+#6 extracting sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 0.6s done
+#6 extracting sha256:38f2d47d8c02a8b2c0f46dc00c861a3b89c027ec20b2e590d3450602712e0c21 0.1s done
+#6 extracting sha256:35c1cb66845b3aef2b1ae2be2e19f9dac3d5f1e270939a83ced7cb1824b99e8f 0.1s
+#6 extracting sha256:35c1cb66845b3aef2b1ae2be2e19f9dac3d5f1e270939a83ced7cb1824b99e8f 0.3s done
+#6 extracting sha256:700042941e8d4889ec9caa986c482ca1b8a4f738fba14472a8af8f7f178ea8cf done
+#6 DONE 1.2s
+
+#7 [base 2/8] WORKDIR /app
+#7 DONE 1.7s
+
+#8 [base 3/8] COPY requirements.lock ./
+#8 DONE 0.0s
+
+#9 [base 4/8] RUN pip install --no-cache-dir -r requirements.lock
+#9 1.027 Collecting alembic==1.20.1 (from -r requirements.lock (line 2))
+#9 1.074   Downloading alembic-1.20.1-py3-none-any.whl.metadata (7.3 kB)
+#9 1.086 Collecting annotated-doc==0.0.5 (from -r requirements.lock (line 3))
+#9 1.094   Downloading annotated_doc-0.0.5-py3-none-any.whl.metadata (6.5 kB)
+#9 1.106 Collecting annotated-types==0.8.0 (from -r requirements.lock (line 4))
+#9 1.114   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#9 1.131 Collecting anyio==4.16.0 (from -r requirements.lock (line 5))
+#9 1.139   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#9 1.156 Collecting argon2-cffi==25.1.0 (from -r requirements.lock (line 6))
+#9 1.165   Downloading argon2_cffi-25.1.0-py3-none-any.whl.metadata (4.1 kB)
+#9 1.179 Collecting argon2-cffi-bindings==26.1.0 (from -r requirements.lock (line 7))
+#9 1.189   Downloading argon2_cffi_bindings-26.1.0-cp310-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (7.5 kB)
+#9 1.259 Collecting cffi==2.1.1 (from -r requirements.lock (line 8))
+#9 1.267   Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+#9 1.281 Collecting click==8.5.1 (from -r requirements.lock (line 9))
+#9 1.289   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#9 1.305 Collecting dnspython==2.9.2 (from -r requirements.lock (line 10))
+#9 1.323   Downloading dnspython-2.9.2-py3-none-any.whl.metadata (5.8 kB)
+#9 1.337 Collecting email-validator==2.3.0 (from -r requirements.lock (line 11))
+#9 1.348   Downloading email_validator-2.3.0-py3-none-any.whl.metadata (26 kB)
+#9 1.400 Collecting fastapi==0.162.2 (from -r requirements.lock (line 12))
+#9 1.408   Downloading fastapi-0.162.2-py3-none-any.whl.metadata (27 kB)
+#9 1.492 Collecting greenlet==3.5.6 (from -r requirements.lock (line 13))
+#9 1.500   Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+#9 1.512 Collecting h11==0.16.0 (from -r requirements.lock (line 14))
+#9 1.520   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#9 1.542 Collecting httptools==0.9.0 (from -r requirements.lock (line 15))
+#9 1.550   Downloading httptools-0.9.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (3.5 kB)
+#9 1.567 Collecting idna==3.20 (from -r requirements.lock (line 16))
+#9 1.575   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#9 1.589 Collecting mako==1.4.3 (from -r requirements.lock (line 17))
+#9 1.596   Downloading mako-1.4.3-py3-none-any.whl.metadata (2.9 kB)
+#9 1.628 Collecting markupsafe==3.0.4 (from -r requirements.lock (line 18))
+#9 1.637   Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#9 1.652 Collecting opentelemetry-api==1.45.2 (from -r requirements.lock (line 19))
+#9 1.660   Downloading opentelemetry_api-1.45.2-py3-none-any.whl.metadata (1.4 kB)
+#9 1.674 Collecting psycopg==3.3.8 (from -r requirements.lock (line 20))
+#9 1.684   Downloading psycopg-3.3.8-py3-none-any.whl.metadata (4.4 kB)
+#9 1.773 Collecting psycopg-binary==3.3.8 (from -r requirements.lock (line 21))
+#9 1.785   Downloading psycopg_binary-3.3.8-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.7 kB)
+#9 1.796 Collecting pwdlib==0.3.1 (from -r requirements.lock (line 22))
+#9 1.807   Downloading pwdlib-0.3.1-py3-none-any.whl.metadata (5.6 kB)
+#9 1.819 Collecting pycparser==3.12 (from -r requirements.lock (line 23))
+#9 1.827   Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+#9 1.887 Collecting pydantic==2.14.3 (from -r requirements.lock (line 24))
+#9 1.895   Downloading pydantic-2.14.3-py3-none-any.whl.metadata (141 kB)
+#9 2.288 Collecting pydantic-core==2.50.4 (from -r requirements.lock (line 25))
+#9 2.297   Downloading pydantic_core-2.50.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 kB)
+#9 2.311 Collecting pydantic-settings==2.16.2 (from -r requirements.lock (line 26))
+#9 2.332   Downloading pydantic_settings-2.16.2-py3-none-any.whl.metadata (4.0 kB)
+#9 2.346 Collecting pyjwt==2.15.1 (from -r requirements.lock (line 27))
+#9 2.354   Downloading pyjwt-2.15.1-py3-none-any.whl.metadata (3.5 kB)
+#9 2.367 Collecting python-dotenv==1.2.4 (from -r requirements.lock (line 28))
+#9 2.375   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+#9 2.400 Collecting pyyaml==6.0.3 (from -r requirements.lock (line 29))
+#9 2.409   Downloading pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.4 kB)
+#9 2.594 Collecting sqlalchemy==2.0.57 (from -r requirements.lock (line 30))
+#9 2.608   Downloading sqlalchemy-2.0.57-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (9.6 kB)
+#9 2.635 Collecting starlette==1.10.0 (from -r requirements.lock (line 31))
+#9 2.643   Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+#9 2.658 Collecting typing-extensions==4.16.0 (from -r requirements.lock (line 32))
+#9 2.666   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#9 2.676 Collecting typing-inspection==0.4.5 (from -r requirements.lock (line 33))
+#9 2.684   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#9 2.696 Collecting tzdata==2026.6 (from -r requirements.lock (line 34))
+#9 2.704   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+#9 2.724 Collecting uvicorn==0.54.0 (from -r requirements.lock (line 35))
+#9 2.732   Downloading uvicorn-0.54.0-py3-none-any.whl.metadata (6.6 kB)
+#9 2.782 Collecting watchfiles==1.3.0 (from -r requirements.lock (line 36))
+#9 2.790   Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
+#9 2.859 Collecting websockets==17.4 (from -r requirements.lock (line 37))
+#9 2.872   Downloading websockets-17.4-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.3 kB)
+#9 2.968 Downloading alembic-1.20.1-py3-none-any.whl (270 kB)
+#9 2.982 Downloading annotated_doc-0.0.5-py3-none-any.whl (5.3 kB)
+#9 2.991 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#9 3.000 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#9 3.009 Downloading argon2_cffi-25.1.0-py3-none-any.whl (14 kB)
+#9 3.019 Downloading argon2_cffi_bindings-26.1.0-cp310-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (26 kB)
+#9 3.027 Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
+#9 3.039 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#9 3.048 Downloading dnspython-2.9.2-py3-none-any.whl (360 kB)
+#9 3.062 Downloading email_validator-2.3.0-py3-none-any.whl (35 kB)
+#9 3.071 Downloading fastapi-0.162.2-py3-none-any.whl (151 kB)
+#9 3.081 Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (621 kB)
+#9 3.084    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 621.4/621.4 kB 332.2 MB/s eta 0:00:00
+#9 3.092 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#9 3.100 Downloading httptools-0.9.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (552 kB)
+#9 3.102    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 552.8/552.8 kB 846.5 MB/s eta 0:00:00
+#9 3.110 Downloading idna-3.20-py3-none-any.whl (69 kB)
+#9 3.117 Downloading mako-1.4.3-py3-none-any.whl (80 kB)
+#9 3.125 Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#9 3.134 Downloading opentelemetry_api-1.45.2-py3-none-any.whl (60 kB)
+#9 3.142 Downloading psycopg-3.3.8-py3-none-any.whl (216 kB)
+#9 3.152 Downloading psycopg_binary-3.3.8-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.2 MB)
+#9 3.183    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.2/5.2 MB 185.4 MB/s eta 0:00:00
+#9 3.196 Downloading pwdlib-0.3.1-py3-none-any.whl (9.3 kB)
+#9 3.203 Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+#9 3.212 Downloading pydantic-2.14.3-py3-none-any.whl (494 kB)
+#9 3.222 Downloading pydantic_core-2.50.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+#9 3.236    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 193.8 MB/s eta 0:00:00
+#9 3.245 Downloading pydantic_settings-2.16.2-py3-none-any.whl (81 kB)
+#9 3.257 Downloading pyjwt-2.15.1-py3-none-any.whl (33 kB)
+#9 3.265 Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+#9 3.273 Downloading pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (807 kB)
+#9 3.276    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 807.9/807.9 kB 302.8 MB/s eta 0:00:00
+#9 3.290 Downloading sqlalchemy-2.0.57-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (3.5 MB)
+#9 3.317    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.5/3.5 MB 123.7 MB/s eta 0:00:00
+#9 3.325 Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+#9 3.333 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#9 3.342 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#9 3.350 Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+#9 3.359 Downloading uvicorn-0.54.0-py3-none-any.whl (87 kB)
+#9 3.368 Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (458 kB)
+#9 3.377 Downloading websockets-17.4-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (226 kB)
+#9 3.448 Installing collected packages: websockets, tzdata, typing-extensions, pyyaml, python-dotenv, pyjwt, pycparser, pwdlib, psycopg-binary, markupsafe, idna, httptools, h11, greenlet, dnspython, click, annotated-types, annotated-doc, uvicorn, typing-inspection, sqlalchemy, pydantic-core, psycopg, opentelemetry-api, mako, email-validator, cffi, anyio, watchfiles, starlette, pydantic, argon2-cffi-bindings, alembic, pydantic-settings, fastapi, argon2-cffi
+#9 5.738 Successfully installed alembic-1.20.1 annotated-doc-0.0.5 annotated-types-0.8.0 anyio-4.16.0 argon2-cffi-25.1.0 argon2-cffi-bindings-26.1.0 cffi-2.1.1 click-8.5.1 dnspython-2.9.2 email-validator-2.3.0 fastapi-0.162.2 greenlet-3.5.6 h11-0.16.0 httptools-0.9.0 idna-3.20 mako-1.4.3 markupsafe-3.0.4 opentelemetry-api-1.45.2 psycopg-3.3.8 psycopg-binary-3.3.8 pwdlib-0.3.1 pycparser-3.12 pydantic-2.14.3 pydantic-core-2.50.4 pydantic-settings-2.16.2 pyjwt-2.15.1 python-dotenv-1.2.4 pyyaml-6.0.3 sqlalchemy-2.0.57 starlette-1.10.0 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 uvicorn-0.54.0 watchfiles-1.3.0 websockets-17.4
+#9 5.738 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#9 DONE 5.9s
+
+#10 [base 5/8] COPY app ./app
+#10 DONE 0.0s
+
+#11 [base 6/8] COPY migrations ./migrations
+#11 DONE 0.0s
+
+#12 [base 7/8] COPY alembic.ini ./
+#12 DONE 0.0s
+
+#13 [base 8/8] RUN groupadd --gid 10001 jg && useradd --create-home --uid 10001 --gid 10001 jg
+#13 DONE 0.1s
+
+#14 exporting to image
+#14 exporting layers
+#14 exporting layers 0.3s done
+#14 writing image sha256:777eebc7796f54f579726419266dbd5e5355fed9f937eda4a1b1f44a43d43ee9 done
+#14 naming to docker.io/library/jg-repuestos-api:academic done
+#14 DONE 0.3s
+
+Exit code: 0
