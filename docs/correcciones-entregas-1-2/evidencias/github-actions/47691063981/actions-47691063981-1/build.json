@@ -1,0 +1,10 @@
+{
+  "stage": "build",
+  "status": "passed",
+  "run_id": "actions-47691063981-1",
+  "timestamp": "2026-12-06T19:23:35.564725+00:00",
+  "image": "jg-repuestos-ci:actions-47691063981-1-runtime",
+  "image_id": "sha256:e7040993107c412c2a030710ea20303e2637fbbcdd82b0af3277abc7738e9604",
+  "database_image": "jg-repuestos-ci:actions-47691063981-1-postgres",
+  "database_image_id": "sha256:018dbecf6a31cfed1f83c218b5e428a52ac389ad46e495f72831641db49d85a9"
+}

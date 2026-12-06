@@ -1,0 +1,10 @@
+{
+  "stage": "smoke",
+  "status": "passed",
+  "run_id": "actions-47691063981-1",
+  "timestamp": "2026-12-06T19:23:46.629569+00:00",
+  "endpoints": [
+    "/api/v1/health",
+    "/api/v1/ready"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "stage": "cleanup",
+  "status": "passed",
+  "run_id": "actions-47691063981-1",
+  "timestamp": "2026-12-06T19:23:50.684287+00:00",
+  "compose_exit_code": 0,
+  "image_cleanup_exit_code": 0
+}

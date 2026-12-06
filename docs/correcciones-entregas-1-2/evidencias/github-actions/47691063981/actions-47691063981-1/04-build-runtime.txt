@@ -1,0 +1,89 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 809B done
+#1 DONE 0.0s
+
+#2 [api internal] load build definition from Dockerfile
+#2 transferring dockerfile: 726B done
+#2 DONE 0.0s
+
+#3 [db internal] load build definition from Dockerfile
+#3 transferring dockerfile: 66B done
+#3 DONE 0.0s
+
+#4 [db internal] load metadata for docker.io/library/postgres:17.11-bookworm
+#4 DONE 0.1s
+
+#5 [api internal] load metadata for docker.io/library/python:3.12.16-slim-bookworm
+#5 DONE 0.1s
+
+#6 [db internal] load .dockerignore
+#6 transferring context: 54B done
+#6 DONE 0.0s
+
+#7 [api internal] load .dockerignore
+#7 transferring context: 319B done
+#7 DONE 0.0s
+
+#8 [db 1/1] FROM docker.io/library/postgres:17.11-bookworm@sha256:665dc7b37ac52a17e298511414c21d23ffa4e6a6ef6225b3e5d59c7afb35e994
+#8 resolve docker.io/library/postgres:17.11-bookworm@sha256:665dc7b37ac52a17e298511414c21d23ffa4e6a6ef6225b3e5d59c7afb35e994 done
+#8 CACHED
+
+#9 [api base 1/8] FROM docker.io/library/python:3.12.16-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+#9 resolve docker.io/library/python:3.12.16-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64 done
+#9 DONE 0.0s
+
+#10 [api internal] load build context
+#10 transferring context: 1.38kB done
+#10 DONE 0.0s
+
+#11 [api base 3/8] COPY requirements.lock ./
+#11 CACHED
+
+#12 [api base 5/8] COPY app ./app
+#12 CACHED
+
+#13 [api base 4/8] RUN pip install --no-cache-dir -r requirements.lock
+#13 CACHED
+
+#14 [api base 7/8] COPY alembic.ini ./
+#14 CACHED
+
+#15 [api base 6/8] COPY migrations ./migrations
+#15 CACHED
+
+#16 [api base 2/8] WORKDIR /app
+#16 CACHED
+
+#17 [api base 8/8] RUN groupadd --gid 10001 jg && useradd --create-home --uid 10001 --gid 10001 jg
+#17 CACHED
+
+#18 [api] exporting to docker image format
+#18 exporting layers done
+#18 exporting manifest sha256:53d22bfe1d351e6ad9163f838d9440b8b8aecbc6c47f441e491d27649b8f6a78 done
+#18 exporting config sha256:e7040993107c412c2a030710ea20303e2637fbbcdd82b0af3277abc7738e9604 done
+#18 sending tarball
+#18 sending tarball 0.7s done
+#18 DONE 0.8s
+
+#19 importing to docker
+#19 DONE 0.0s
+
+#20 [api] resolving provenance for metadata file
+#20 DONE 0.0s
+
+#21 [db] exporting to docker image format
+#21 exporting layers done
+#21 exporting manifest sha256:34abd9d98de221e6e834a16ad57c5e9a5ca844f8289004be2346cd9790c12206 done
+#21 exporting config sha256:018dbecf6a31cfed1f83c218b5e428a52ac389ad46e495f72831641db49d85a9 done
+#21 sending tarball 1.2s done
+#21 DONE 1.2s
+
+#22 importing to docker
+#22 DONE 0.0s
+
+#23 [db] resolving provenance for metadata file
+#23 DONE 0.0s
+ db  Built
+ api  Built
+
+Exit code: 0
