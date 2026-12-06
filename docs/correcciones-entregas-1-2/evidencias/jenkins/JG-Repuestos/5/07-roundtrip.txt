@@ -1,0 +1,3 @@
+{"status": "passed", "operation": "write-read-cleanup", "id": "a8869e8b-020e-4af7-8d5f-94224471f0dc", "host": "db", "configured_port": 5432, "server_port": 5432, "database": "jg_ci", "verified": ["id", "email", "full_name", "inactive", "no_roles"], "cleanup": "passed"}
+
+Exit code: 0

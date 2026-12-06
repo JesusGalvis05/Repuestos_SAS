@@ -1,0 +1,391 @@
+Started by user admin
+Checking out git https://github.com/JesusGalvis05/Repuestos_SAS.git into /var/jenkins_home/jobs/JG-Repuestos/workspace@script/ffd36ec8267048645df955269414e74716d428608f323aa8dd460ac41c4d9953 to read Jenkinsfile
+The recommended git tool is: NONE
+using credential jg-github
+ > git rev-parse --resolve-git-dir /var/jenkins_home/jobs/JG-Repuestos/workspace@script/ffd36ec8267048645df955269414e74716d428608f323aa8dd460ac41c4d9953/.git # timeout=10
+Fetching changes from the remote Git repository
+ > git config remote.origin.url https://github.com/JesusGalvis05/Repuestos_SAS.git # timeout=10
+Fetching upstream changes from https://github.com/JesusGalvis05/Repuestos_SAS.git
+ > git --version # timeout=10
+ > git --version # 'git version 2.47.3'
+using GIT_ASKPASS to set credentials Lectura del repositorio JG Repuestos
+ > git fetch --tags --force --progress -- https://github.com/JesusGalvis05/Repuestos_SAS.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+ > git rev-parse refs/remotes/origin/mejoras/entregas-1-2^{commit} # timeout=10
+Checking out Revision 12dbdbe7e5c69299624f8c30c31b264fca9c5653 (refs/remotes/origin/mejoras/entregas-1-2)
+ > git config core.sparsecheckout # timeout=10
+ > git checkout -f 12dbdbe7e5c69299624f8c30c31b264fca9c5653 # timeout=10
+Commit message: "resultados de integracion"
+ > git rev-list --no-walk 812bdb3e7b8c58f1929da17998dd609469aa73bf # timeout=10
+[Pipeline] Start of Pipeline
+[Pipeline] node
+Running on Jenkins in /var/jenkins_home/jobs/JG-Repuestos/workspace
+[Pipeline] {
+[Pipeline] withEnv
+[Pipeline] {
+[Pipeline] timestamps
+[Pipeline] {
+[Pipeline] timeout
+[2026-12-06T19:30:26.655Z] Timeout set to expire in 30 min
+[Pipeline] {
+[Pipeline] stage
+[Pipeline] { (Pruebas automatizadas)
+[Pipeline] deleteDir
+[Pipeline] checkout
+[2026-12-06T19:30:26.765Z] The recommended git tool is: NONE
+[2026-12-06T19:30:26.765Z] using credential jg-github
+[2026-12-06T19:30:26.773Z] Cloning the remote Git repository
+[2026-12-06T19:30:26.773Z] Cloning repository https://github.com/JesusGalvis05/Repuestos_SAS.git
+[2026-12-06T19:30:26.773Z]  > git init /var/jenkins_home/jobs/JG-Repuestos/workspace # timeout=10
+[2026-12-06T19:30:26.782Z] Fetching upstream changes from https://github.com/JesusGalvis05/Repuestos_SAS.git
+[2026-12-06T19:30:26.783Z]  > git --version # timeout=10
+[2026-12-06T19:30:26.785Z]  > git --version # 'git version 2.47.3'
+[2026-12-06T19:30:26.786Z] using GIT_ASKPASS to set credentials Lectura del repositorio JG Repuestos
+[2026-12-06T19:30:26.790Z]  > git fetch --tags --force --progress -- https://github.com/JesusGalvis05/Repuestos_SAS.git +refs/heads/*:refs/remotes/origin/* # timeout=10
+[2026-12-06T19:30:28.030Z]  > git config remote.origin.url https://github.com/JesusGalvis05/Repuestos_SAS.git # timeout=10
+[2026-12-06T19:30:28.033Z]  > git config --add remote.origin.fetch +refs/heads/*:refs/remotes/origin/* # timeout=10
+[2026-12-06T19:30:28.037Z] Avoid second fetch
+[2026-12-06T19:30:28.037Z]  > git rev-parse refs/remotes/origin/mejoras/entregas-1-2^{commit} # timeout=10
+[2026-12-06T19:30:28.040Z] Checking out Revision 12dbdbe7e5c69299624f8c30c31b264fca9c5653 (refs/remotes/origin/mejoras/entregas-1-2)
+[2026-12-06T19:30:28.041Z]  > git config core.sparsecheckout # timeout=10
+[2026-12-06T19:30:28.043Z]  > git checkout -f 12dbdbe7e5c69299624f8c30c31b264fca9c5653 # timeout=10
+[2026-12-06T19:30:28.075Z] Commit message: "resultados de integracion"
+[Pipeline] sh
+[2026-12-06T19:30:28.342Z] + python3 scripts/ci_pipeline.py test
+[2026-12-06T19:30:28.893Z] #1 [internal] load local bake definitions
+[2026-12-06T19:30:28.893Z] #1 reading from stdin 1.14kB done
+[2026-12-06T19:30:28.893Z] #1 DONE 0.0s
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #2 [db internal] load build definition from Dockerfile
+[2026-12-06T19:30:28.893Z] #2 transferring dockerfile: 66B done
+[2026-12-06T19:30:28.893Z] #2 DONE 0.0s
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #3 [db internal] load metadata for docker.io/library/postgres:17.11-bookworm
+[2026-12-06T19:30:28.893Z] #3 DONE 0.0s
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #4 [tests internal] load build definition from Dockerfile
+[2026-12-06T19:30:28.893Z] #4 transferring dockerfile: 726B done
+[2026-12-06T19:30:28.893Z] #4 DONE 0.0s
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #5 [db internal] load .dockerignore
+[2026-12-06T19:30:28.893Z] #5 transferring context: 54B done
+[2026-12-06T19:30:28.893Z] #5 DONE 0.0s
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #6 [db 1/1] FROM docker.io/library/postgres:17.11-bookworm
+[2026-12-06T19:30:28.893Z] #6 CACHED
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #7 [db] exporting to image
+[2026-12-06T19:30:28.893Z] #7 exporting layers done
+[2026-12-06T19:30:28.893Z] #7 writing image sha256:7bf07ac45cb64140de52c18418034d3f74572f4dc59123fb4d881a875696c9f6 done
+[2026-12-06T19:30:28.893Z] #7 naming to docker.io/library/jg-repuestos-ci:jenkins-jg-repuestos-5-postgres done
+[2026-12-06T19:30:28.893Z] #7 DONE 0.0s
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #8 [db] resolving provenance for metadata file
+[2026-12-06T19:30:28.893Z] #8 DONE 0.0s
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #9 [tests internal] load metadata for docker.io/library/python:3.12.16-slim-bookworm
+[2026-12-06T19:30:28.893Z] #9 DONE 0.4s
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #10 [tests internal] load .dockerignore
+[2026-12-06T19:30:28.893Z] #10 transferring context: 319B done
+[2026-12-06T19:30:28.893Z] #10 DONE 0.0s
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #11 [tests base 1/8] FROM docker.io/library/python:3.12.16-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+[2026-12-06T19:30:28.893Z] #11 DONE 0.0s
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #12 [tests internal] load build context
+[2026-12-06T19:30:28.893Z] #12 transferring context: 78.73kB 0.0s done
+[2026-12-06T19:30:28.893Z] #12 DONE 0.0s
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #13 [tests base 4/8] RUN pip install --no-cache-dir -r requirements.lock
+[2026-12-06T19:30:28.893Z] #13 CACHED
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #14 [tests base 6/8] COPY migrations ./migrations
+[2026-12-06T19:30:28.893Z] #14 CACHED
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #15 [tests base 7/8] COPY alembic.ini ./
+[2026-12-06T19:30:28.893Z] #15 CACHED
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #16 [tests base 3/8] COPY requirements.lock ./
+[2026-12-06T19:30:28.893Z] #16 CACHED
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #17 [tests base 5/8] COPY app ./app
+[2026-12-06T19:30:28.893Z] #17 CACHED
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #18 [tests test 2/4] RUN pip install --no-cache-dir -r requirements-dev.lock
+[2026-12-06T19:30:28.893Z] #18 CACHED
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #19 [tests test 3/4] COPY tests ./tests
+[2026-12-06T19:30:28.893Z] #19 CACHED
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #20 [tests base 2/8] WORKDIR /app
+[2026-12-06T19:30:28.893Z] #20 CACHED
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #21 [tests base 8/8] RUN groupadd --gid 10001 jg && useradd --create-home --uid 10001 --gid 10001 jg
+[2026-12-06T19:30:28.893Z] #21 CACHED
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #22 [tests test 1/4] COPY requirements-dev.lock ./
+[2026-12-06T19:30:28.893Z] #22 CACHED
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #23 [tests test 4/4] COPY pyproject.toml ./
+[2026-12-06T19:30:28.893Z] #23 CACHED
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #24 [tests] exporting to image
+[2026-12-06T19:30:28.893Z] #24 exporting layers done
+[2026-12-06T19:30:28.893Z] #24 writing image sha256:6974ae8eae47fc4748dea957c97d2ad42fffb1418d7da99c47ba3fd6e6aee478 done
+[2026-12-06T19:30:28.893Z] #24 naming to docker.io/library/jg-repuestos-ci:jenkins-jg-repuestos-5-test done
+[2026-12-06T19:30:28.893Z] #24 DONE 0.0s
+[2026-12-06T19:30:28.893Z] 
+[2026-12-06T19:30:28.893Z] #25 [tests] resolving provenance for metadata file
+[2026-12-06T19:30:28.893Z] #25 DONE 0.0s
+[2026-12-06T19:30:28.893Z]  Image jg-repuestos-ci:jenkins-jg-repuestos-5-postgres Building 
+[2026-12-06T19:30:28.893Z]  Image jg-repuestos-ci:jenkins-jg-repuestos-5-test Building 
+[2026-12-06T19:30:28.893Z]  Image jg-repuestos-ci:jenkins-jg-repuestos-5-test Built 
+[2026-12-06T19:30:28.893Z]  Image jg-repuestos-ci:jenkins-jg-repuestos-5-postgres Built 
+[2026-12-06T19:30:32.125Z]  Network jg-ci-jenkins-jg-repuestos-5_ci-network Creating 
+[2026-12-06T19:30:32.125Z]  Network jg-ci-jenkins-jg-repuestos-5_ci-network Creating 
+[2026-12-06T19:30:32.125Z]  Network jg-ci-jenkins-jg-repuestos-5_ci-network Created 
+[2026-12-06T19:30:32.125Z]  Network jg-ci-jenkins-jg-repuestos-5_ci-network Created 
+[2026-12-06T19:30:32.125Z]  Container jg-ci-jenkins-jg-repuestos-5-db-1 Creating 
+[2026-12-06T19:30:32.125Z]  Container jg-ci-jenkins-jg-repuestos-5-db-1 Created 
+[2026-12-06T19:30:32.125Z]  Container jg-ci-jenkins-jg-repuestos-5-db-1 Starting 
+[2026-12-06T19:30:32.125Z]  Container jg-ci-jenkins-jg-repuestos-5-db-1 Started 
+[2026-12-06T19:30:32.125Z]  Container jg-ci-jenkins-jg-repuestos-5-db-1 Waiting 
+[2026-12-06T19:30:32.125Z]  Container jg-ci-jenkins-jg-repuestos-5-db-1 Healthy 
+[2026-12-06T19:30:40.155Z] ................................                                         [100%]
+[2026-12-06T19:30:40.155Z] =============================== warnings summary ===============================
+[2026-12-06T19:30:40.155Z] ../usr/local/lib/python3.12/site-packages/fastapi/testclient.py:1
+[2026-12-06T19:30:40.155Z]   /usr/local/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+[2026-12-06T19:30:40.155Z]     from starlette.testclient import TestClient as TestClient  # noqa
+[2026-12-06T19:30:40.155Z] 
+[2026-12-06T19:30:40.156Z] -- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+[2026-12-06T19:30:40.156Z] 32 passed, 1 warning in 5.40s
+[2026-12-06T19:30:40.156Z]  Container jg-ci-jenkins-jg-repuestos-5-tests Creating 
+[2026-12-06T19:30:40.156Z]  Container jg-ci-jenkins-jg-repuestos-5-tests Created 
+[2026-12-06T19:30:40.156Z] INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+[2026-12-06T19:30:40.156Z] INFO  [alembic.runtime.migration] Will assume transactional DDL.
+[2026-12-06T19:30:40.156Z] INFO  [alembic.runtime.migration] Running upgrade  -> 0001_identity, Seguridad, sesiones, RBAC y auditoría; sin usuarios ni credenciales iniciales.
+Post stage
+[Pipeline] junit
+[2026-12-06T19:30:40.180Z] Recording test results
+[2026-12-06T19:30:40.198Z] [Checks API] No suitable checks publisher found.
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Construccion de imagen)
+[Pipeline] sh
+[2026-12-06T19:30:40.505Z] + python3 scripts/ci_pipeline.py build
+[2026-12-06T19:30:41.056Z] #1 [internal] load local bake definitions
+[2026-12-06T19:30:41.056Z] #1 reading from stdin 1.14kB done
+[2026-12-06T19:30:41.056Z] #1 DONE 0.0s
+[2026-12-06T19:30:41.056Z] 
+[2026-12-06T19:30:41.056Z] #2 [db internal] load build definition from Dockerfile
+[2026-12-06T19:30:41.056Z] #2 transferring dockerfile: 66B done
+[2026-12-06T19:30:41.056Z] #2 DONE 0.0s
+[2026-12-06T19:30:41.056Z] 
+[2026-12-06T19:30:41.056Z] #3 [db internal] load metadata for docker.io/library/postgres:17.11-bookworm
+[2026-12-06T19:30:41.056Z] #3 DONE 0.0s
+[2026-12-06T19:30:41.056Z] 
+[2026-12-06T19:30:41.056Z] #4 [api internal] load build definition from Dockerfile
+[2026-12-06T19:30:41.056Z] #4 transferring dockerfile: 726B done
+[2026-12-06T19:30:41.056Z] #4 DONE 0.0s
+[2026-12-06T19:30:41.056Z] 
+[2026-12-06T19:30:41.056Z] #5 [db internal] load .dockerignore
+[2026-12-06T19:30:41.056Z] #5 transferring context: 54B done
+[2026-12-06T19:30:41.056Z] #5 DONE 0.0s
+[2026-12-06T19:30:41.056Z] 
+[2026-12-06T19:30:41.056Z] #6 [db 1/1] FROM docker.io/library/postgres:17.11-bookworm
+[2026-12-06T19:30:41.056Z] #6 CACHED
+[2026-12-06T19:30:41.056Z] 
+[2026-12-06T19:30:41.056Z] #7 [db] exporting to image
+[2026-12-06T19:30:41.056Z] #7 exporting layers done
+[2026-12-06T19:30:41.056Z] #7 writing image sha256:7bf07ac45cb64140de52c18418034d3f74572f4dc59123fb4d881a875696c9f6 done
+[2026-12-06T19:30:41.056Z] #7 naming to docker.io/library/jg-repuestos-ci:jenkins-jg-repuestos-5-postgres done
+[2026-12-06T19:30:41.056Z] #7 DONE 0.0s
+[2026-12-06T19:30:41.056Z] 
+[2026-12-06T19:30:41.056Z] #8 [db] resolving provenance for metadata file
+[2026-12-06T19:30:41.056Z] #8 DONE 0.0s
+[2026-12-06T19:30:41.056Z] 
+[2026-12-06T19:30:41.056Z] #9 [api internal] load metadata for docker.io/library/python:3.12.16-slim-bookworm
+[2026-12-06T19:30:41.056Z] #9 DONE 0.2s
+[2026-12-06T19:30:41.056Z] 
+[2026-12-06T19:30:41.056Z] #10 [api internal] load .dockerignore
+[2026-12-06T19:30:41.056Z] #10 transferring context: 319B done
+[2026-12-06T19:30:41.056Z] #10 DONE 0.0s
+[2026-12-06T19:30:41.056Z] 
+[2026-12-06T19:30:41.056Z] #11 [api base 1/8] FROM docker.io/library/python:3.12.16-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+[2026-12-06T19:30:41.056Z] #11 DONE 0.0s
+[2026-12-06T19:30:41.056Z] 
+[2026-12-06T19:30:41.056Z] #12 [api internal] load build context
+[2026-12-06T19:30:41.056Z] #12 transferring context: 1.38kB 0.0s done
+[2026-12-06T19:30:41.056Z] #12 DONE 0.0s
+[2026-12-06T19:30:41.056Z] 
+[2026-12-06T19:30:41.056Z] #13 [api base 7/8] COPY alembic.ini ./
+[2026-12-06T19:30:41.056Z] #13 CACHED
+[2026-12-06T19:30:41.056Z] 
+[2026-12-06T19:30:41.056Z] #14 [api base 5/8] COPY app ./app
+[2026-12-06T19:30:41.056Z] #14 CACHED
+[2026-12-06T19:30:41.056Z] 
+[2026-12-06T19:30:41.056Z] #15 [api base 6/8] COPY migrations ./migrations
+[2026-12-06T19:30:41.056Z] #15 CACHED
+[2026-12-06T19:30:41.056Z] 
+[2026-12-06T19:30:41.056Z] #16 [api base 3/8] COPY requirements.lock ./
+[2026-12-06T19:30:41.056Z] #16 CACHED
+[2026-12-06T19:30:41.056Z] 
+[2026-12-06T19:30:41.056Z] #17 [api base 2/8] WORKDIR /app
+[2026-12-06T19:30:41.056Z] #17 CACHED
+[2026-12-06T19:30:41.056Z] 
+[2026-12-06T19:30:41.056Z] #18 [api base 4/8] RUN pip install --no-cache-dir -r requirements.lock
+[2026-12-06T19:30:41.056Z] #18 CACHED
+[2026-12-06T19:30:41.056Z] 
+[2026-12-06T19:30:41.056Z] #19 [api base 8/8] RUN groupadd --gid 10001 jg && useradd --create-home --uid 10001 --gid 10001 jg
+[2026-12-06T19:30:41.056Z] #19 CACHED
+[2026-12-06T19:30:41.056Z] 
+[2026-12-06T19:30:41.056Z] #20 [api] exporting to image
+[2026-12-06T19:30:41.056Z] #20 exporting layers done
+[2026-12-06T19:30:41.056Z] #20 writing image sha256:855f57a715e5846cfcd505efd06a056aee747ae444141fa3c788c94401e6da30 done
+[2026-12-06T19:30:41.056Z] #20 naming to docker.io/library/jg-repuestos-ci:jenkins-jg-repuestos-5-runtime done
+[2026-12-06T19:30:41.056Z] #20 DONE 0.0s
+[2026-12-06T19:30:41.056Z] 
+[2026-12-06T19:30:41.056Z] #21 [api] resolving provenance for metadata file
+[2026-12-06T19:30:41.056Z] #21 DONE 0.0s
+[2026-12-06T19:30:41.056Z]  Image jg-repuestos-ci:jenkins-jg-repuestos-5-runtime Building 
+[2026-12-06T19:30:41.056Z]  Image jg-repuestos-ci:jenkins-jg-repuestos-5-postgres Building 
+[2026-12-06T19:30:41.056Z]  Image jg-repuestos-ci:jenkins-jg-repuestos-5-postgres Built 
+[2026-12-06T19:30:41.056Z]  Image jg-repuestos-ci:jenkins-jg-repuestos-5-runtime Built 
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Prueba de humo)
+[Pipeline] sh
+[2026-12-06T19:30:41.366Z] + python3 scripts/ci_pipeline.py smoke
+[2026-12-06T19:30:44.597Z] time="2026-12-06T19:30:41Z" level=warning msg="Found orphan containers (jg-ci-jenkins-jg-repuestos-5-tests) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+[2026-12-06T19:30:44.597Z]  Container jg-ci-jenkins-jg-repuestos-5-db-1 Recreate 
+[2026-12-06T19:30:44.597Z]  Container jg-ci-jenkins-jg-repuestos-5-db-1 Recreated 
+[2026-12-06T19:30:44.597Z]  Container jg-ci-jenkins-jg-repuestos-5-db-1 Starting 
+[2026-12-06T19:30:44.597Z]  Container jg-ci-jenkins-jg-repuestos-5-db-1 Started 
+[2026-12-06T19:30:44.597Z]  Container jg-ci-jenkins-jg-repuestos-5-db-1 Waiting 
+[2026-12-06T19:30:44.597Z]  Container jg-ci-jenkins-jg-repuestos-5-db-1 Healthy 
+[2026-12-06T19:30:51.080Z] time="2026-12-06T19:30:44Z" level=warning msg="Found orphan containers (jg-ci-jenkins-jg-repuestos-5-tests) for this project. If you removed or renamed this service in your compose file, you can run this command with the --remove-orphans flag to clean it up."
+[2026-12-06T19:30:51.080Z]  Container jg-ci-jenkins-jg-repuestos-5-db-1 Running 
+[2026-12-06T19:30:51.080Z]  Container jg-ci-jenkins-jg-repuestos-5-api-1 Creating 
+[2026-12-06T19:30:51.080Z]  Container jg-ci-jenkins-jg-repuestos-5-api-1 Created 
+[2026-12-06T19:30:51.080Z]  Container jg-ci-jenkins-jg-repuestos-5-db-1 Waiting 
+[2026-12-06T19:30:51.080Z]  Container jg-ci-jenkins-jg-repuestos-5-db-1 Healthy 
+[2026-12-06T19:30:51.080Z]  Container jg-ci-jenkins-jg-repuestos-5-api-1 Starting 
+[2026-12-06T19:30:51.080Z]  Container jg-ci-jenkins-jg-repuestos-5-api-1 Started 
+[2026-12-06T19:30:51.080Z]  Container jg-ci-jenkins-jg-repuestos-5-db-1 Waiting 
+[2026-12-06T19:30:51.080Z]  Container jg-ci-jenkins-jg-repuestos-5-api-1 Waiting 
+[2026-12-06T19:30:51.080Z]  Container jg-ci-jenkins-jg-repuestos-5-db-1 Healthy 
+[2026-12-06T19:30:51.080Z]  Container jg-ci-jenkins-jg-repuestos-5-api-1 Healthy 
+[2026-12-06T19:30:51.080Z] {"health": {"status": "ok", "service": "jg-repuestos", "phase": 1}, "ready": {"status": "ready"}}
+[2026-12-06T19:30:51.992Z] {"status": "passed", "operation": "write-read-cleanup", "id": "a8869e8b-020e-4af7-8d5f-94224471f0dc", "host": "db", "configured_port": 5432, "server_port": 5432, "database": "jg_ci", "verified": ["id", "email", "full_name", "inactive", "no_roles"], "cleanup": "passed"}
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] stage
+[Pipeline] { (Declarative: Post Actions)
+[Pipeline] script
+[Pipeline] {
+[Pipeline] sh
+[2026-12-06T19:30:52.325Z] + python3 scripts/ci_pipeline.py cleanup
+[2026-12-06T19:30:52.325Z] db-1  | The files belonging to this database system will be owned by user "postgres".
+[2026-12-06T19:30:52.325Z] api-1  | INFO  [alembic.runtime.migration] Context impl PostgresqlImpl.
+[2026-12-06T19:30:52.325Z] db-1   | This user must also own the server process.
+[2026-12-06T19:30:52.325Z] db-1   | 
+[2026-12-06T19:30:52.325Z] db-1   | The database cluster will be initialized with locale "en_US.utf8".
+[2026-12-06T19:30:52.325Z] db-1   | The default database encoding has accordingly been set to "UTF8".
+[2026-12-06T19:30:52.325Z] api-1  | INFO  [alembic.runtime.migration] Will assume transactional DDL.
+[2026-12-06T19:30:52.325Z] db-1   | The default text search configuration will be set to "english".
+[2026-12-06T19:30:52.325Z] db-1   | 
+[2026-12-06T19:30:52.325Z] db-1   | Data page checksums are disabled.
+[2026-12-06T19:30:52.325Z] db-1   | 
+[2026-12-06T19:30:52.325Z] db-1   | fixing permissions on existing directory /var/lib/postgresql/data ... ok
+[2026-12-06T19:30:52.325Z] db-1   | creating subdirectories ... ok
+[2026-12-06T19:30:52.325Z] db-1   | selecting dynamic shared memory implementation ... posix
+[2026-12-06T19:30:52.325Z] db-1   | selecting default "max_connections" ... 100
+[2026-12-06T19:30:52.325Z] db-1   | selecting default "shared_buffers" ... 128MB
+[2026-12-06T19:30:52.325Z] db-1   | selecting default time zone ... Etc/UTC
+[2026-12-06T19:30:52.325Z] db-1   | creating configuration files ... ok
+[2026-12-06T19:30:52.325Z] db-1   | running bootstrap script ... ok
+[2026-12-06T19:30:52.325Z] db-1   | performing post-bootstrap initialization ... ok
+[2026-12-06T19:30:52.325Z] db-1   | initdb: warning: enabling "trust" authentication for local connections
+[2026-12-06T19:30:52.325Z] db-1   | initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+[2026-12-06T19:30:52.325Z] db-1   | syncing data to disk ... ok
+[2026-12-06T19:30:52.325Z] db-1   | 
+[2026-12-06T19:30:52.325Z] db-1   | 
+[2026-12-06T19:30:52.325Z] db-1   | Success. You can now start the database server using:
+[2026-12-06T19:30:52.325Z] db-1   | 
+[2026-12-06T19:30:52.325Z] db-1   |     pg_ctl -D /var/lib/postgresql/data -l logfile start
+[2026-12-06T19:30:52.325Z] db-1   | 
+[2026-12-06T19:30:52.325Z] db-1   | waiting for server to start....2026-12-06 19:30:41.828 UTC [49] LOG:  starting PostgreSQL 17.11 (Debian 17.11-1.pgdg12+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+[2026-12-06T19:30:52.325Z] db-1   | 2026-12-06 19:30:41.830 UTC [49] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+[2026-12-06T19:30:52.325Z] db-1   | 2026-12-06 19:30:41.831 UTC [52] LOG:  database system was shut down at 2026-12-06 19:30:41 UTC
+[2026-12-06T19:30:52.325Z] db-1   | 2026-12-06 19:30:41.833 UTC [49] LOG:  database system is ready to accept connections
+[2026-12-06T19:30:52.325Z] db-1   |  done
+[2026-12-06T19:30:52.325Z] db-1   | server started
+[2026-12-06T19:30:52.325Z] db-1   | CREATE DATABASE
+[2026-12-06T19:30:52.325Z] db-1   | 
+[2026-12-06T19:30:52.325Z] db-1   | 
+[2026-12-06T19:30:52.325Z] db-1   | /usr/local/bin/docker-entrypoint.sh: ignoring /docker-entrypoint-initdb.d/*
+[2026-12-06T19:30:52.325Z] db-1   | 
+[2026-12-06T19:30:52.325Z] db-1   | waiting for server to shut down....2026-12-06 19:30:41.977 UTC [49] LOG:  received fast shutdown request
+[2026-12-06T19:30:52.325Z] api-1  | INFO  [alembic.runtime.migration] Running upgrade  -> 0001_identity, Seguridad, sesiones, RBAC y auditoría; sin usuarios ni credenciales iniciales.
+[2026-12-06T19:30:52.325Z] api-1  | INFO:     Started server process [1]
+[2026-12-06T19:30:52.325Z] api-1  | INFO:     Waiting for application startup.
+[2026-12-06T19:30:52.325Z] api-1  | INFO:     Application startup complete.
+[2026-12-06T19:30:52.325Z] api-1  | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+[2026-12-06T19:30:52.325Z] db-1   | 2026-12-06 19:30:41.977 UTC [49] LOG:  aborting any active transactions
+[2026-12-06T19:30:52.325Z] db-1   | 2026-12-06 19:30:41.978 UTC [49] LOG:  background worker "logical replication launcher" (PID 55) exited with exit code 1
+[2026-12-06T19:30:52.325Z] db-1   | 2026-12-06 19:30:41.978 UTC [50] LOG:  shutting down
+[2026-12-06T19:30:52.325Z] db-1   | 2026-12-06 19:30:41.978 UTC [50] LOG:  checkpoint starting: shutdown immediate
+[2026-12-06T19:30:52.325Z] db-1   | 2026-12-06 19:30:41.981 UTC [50] LOG:  checkpoint complete: wrote 921 buffers (5.6%); 0 WAL file(s) added, 0 removed, 0 recycled; write=0.003 s, sync=0.001 s, total=0.004 s; sync files=301, longest=0.001 s, average=0.000 s; distance=4238 kB, estimate=4238 kB; lsn=0/190A9B8, redo lsn=0/190A9B8
+[2026-12-06T19:30:52.326Z] db-1   | 2026-12-06 19:30:41.984 UTC [49] LOG:  database system is shut down
+[2026-12-06T19:30:52.326Z] db-1   |  done
+[2026-12-06T19:30:52.326Z] db-1   | server stopped
+[2026-12-06T19:30:52.326Z] db-1   | 
+[2026-12-06T19:30:52.326Z] db-1   | PostgreSQL init process complete; ready for start up.
+[2026-12-06T19:30:52.326Z] db-1   | 
+[2026-12-06T19:30:52.326Z] db-1   | 2026-12-06 19:30:42.093 UTC [1] LOG:  starting PostgreSQL 17.11 (Debian 17.11-1.pgdg12+2) on x86_64-pc-linux-gnu, compiled by gcc (Debian 12.2.0-14+deb12u1) 12.2.0, 64-bit
+[2026-12-06T19:30:52.326Z] db-1   | 2026-12-06 19:30:42.093 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+[2026-12-06T19:30:52.326Z] db-1   | 2026-12-06 19:30:42.093 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+[2026-12-06T19:30:52.326Z] db-1   | 2026-12-06 19:30:42.096 UTC [1] LOG:  listening on Unix socket "/var/run/postgresql/.s.PGSQL.5432"
+[2026-12-06T19:30:52.326Z] db-1   | 2026-12-06 19:30:42.097 UTC [65] LOG:  database system was shut down at 2026-12-06 19:30:41 UTC
+[2026-12-06T19:30:52.326Z] db-1   | 2026-12-06 19:30:42.099 UTC [1] LOG:  database system is ready to accept connections
+[2026-12-06T19:30:52.877Z]  Container jg-ci-jenkins-jg-repuestos-5-tests Stopping 
+[2026-12-06T19:30:52.877Z]  Container jg-ci-jenkins-jg-repuestos-5-api-1 Stopping 
+[2026-12-06T19:30:52.877Z]  Container jg-ci-jenkins-jg-repuestos-5-tests Stopped 
+[2026-12-06T19:30:52.877Z]  Container jg-ci-jenkins-jg-repuestos-5-tests Removing 
+[2026-12-06T19:30:52.877Z]  Container jg-ci-jenkins-jg-repuestos-5-tests Removed 
+[2026-12-06T19:30:52.877Z]  Container jg-ci-jenkins-jg-repuestos-5-api-1 Stopped 
+[2026-12-06T19:30:52.877Z]  Container jg-ci-jenkins-jg-repuestos-5-api-1 Removing 
+[2026-12-06T19:30:52.877Z]  Container jg-ci-jenkins-jg-repuestos-5-api-1 Removed 
+[2026-12-06T19:30:52.877Z]  Container jg-ci-jenkins-jg-repuestos-5-db-1 Stopping 
+[2026-12-06T19:30:52.877Z]  Container jg-ci-jenkins-jg-repuestos-5-db-1 Stopped 
+[2026-12-06T19:30:52.877Z]  Container jg-ci-jenkins-jg-repuestos-5-db-1 Removing 
+[2026-12-06T19:30:52.877Z]  Container jg-ci-jenkins-jg-repuestos-5-db-1 Removed 
+[2026-12-06T19:30:52.877Z]  Container jg-ci-jenkins-jg-repuestos-5-tests Stopping 
+[2026-12-06T19:30:52.877Z]  Container jg-ci-jenkins-jg-repuestos-5-tests Error Error while Stopping
+[2026-12-06T19:30:52.877Z]  Container jg-ci-jenkins-jg-repuestos-5-tests Removed 
+[2026-12-06T19:30:52.877Z]  Network jg-ci-jenkins-jg-repuestos-5_ci-network Removing 
+[2026-12-06T19:30:52.877Z]  Network jg-ci-jenkins-jg-repuestos-5_ci-network Removed 
+[2026-12-06T19:30:52.877Z] Untagged: jg-repuestos-ci:jenkins-jg-repuestos-5-test
+[2026-12-06T19:30:52.877Z] Deleted: sha256:6974ae8eae47fc4748dea957c97d2ad42fffb1418d7da99c47ba3fd6e6aee478
+[2026-12-06T19:30:52.877Z] Untagged: jg-repuestos-ci:jenkins-jg-repuestos-5-runtime
+[2026-12-06T19:30:52.877Z] Deleted: sha256:855f57a715e5846cfcd505efd06a056aee747ae444141fa3c788c94401e6da30
+[2026-12-06T19:30:52.877Z] Untagged: jg-repuestos-ci:jenkins-jg-repuestos-5-postgres
+[2026-12-06T19:30:52.877Z] Deleted: sha256:7bf07ac45cb64140de52c18418034d3f74572f4dc59123fb4d881a875696c9f6
+[Pipeline] archiveArtifacts
+[2026-12-06T19:30:52.893Z] Archiving artifacts
+[Pipeline] }
+[Pipeline] // script
+[Pipeline] }
+[Pipeline] // stage
+[Pipeline] }
+[Pipeline] // timeout
+[Pipeline] }
+[Pipeline] // timestamps
+[Pipeline] }
+[Pipeline] // withEnv
+[Pipeline] }
+[Pipeline] // node
+[Pipeline] End of Pipeline
+Finished: SUCCESS

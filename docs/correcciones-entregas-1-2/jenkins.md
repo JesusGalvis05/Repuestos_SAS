@@ -23,7 +23,7 @@ comparten esos recursos. Fuente: https://www.jenkins.io/doc/book/installing/dock
 | Python | 3.12.16 en backend | Aplicación y pruebas |
 | PostgreSQL | 17.11-bookworm | Base de datos |
 | Compose | Plugin incluido en imagen CLI | Orquestación |
-| Git y GitHub | Versión del ejecutable pendiente de comprobar | Control de versiones y repositorio |
+| Git y GitHub | Git 2.55.0 (equipo), 2.47.3 (Jenkins) | Control de versiones y repositorio |
 
 En el equipo se comprobó Windows 11 Pro 10.0.26300, Git 2.55.0 para Windows,
 Python 3.12.10, Node.js 24.18.0, Docker Desktop 4.98.0, Docker Engine 29.9.2
@@ -33,8 +33,8 @@ ejecuta Temurin Java 21.0.13. La máquina Windows reporta modelo Lenovo 83LK y
 capacidad del SSD es un dato suministrado por el estudiante; no se comprobó
 la capacidad libre.
 
-Las versiones de Windows, Docker Desktop, Git y demás herramientas locales deben
-recogerse en la validación real; una versión declarada no verifica su ejecución.
+Las versiones locales se comprobaron en la revisión. El servicio GitHub es
+remoto y no presenta una versión local aplicable.
 
 | Plugin directo | Versión | Función y motivo |
 | --- | --- | --- |

@@ -1,0 +1,10 @@
+{
+  "stage": "build",
+  "status": "passed",
+  "run_id": "jenkins-jg-repuestos-5",
+  "timestamp": "2026-12-06T19:30:40.862398+00:00",
+  "image": "jg-repuestos-ci:jenkins-jg-repuestos-5-runtime",
+  "image_id": "sha256:855f57a715e5846cfcd505efd06a056aee747ae444141fa3c788c94401e6da30",
+  "database_image": "jg-repuestos-ci:jenkins-jg-repuestos-5-postgres",
+  "database_image_id": "sha256:7bf07ac45cb64140de52c18418034d3f74572f4dc59123fb4d881a875696c9f6"
+}

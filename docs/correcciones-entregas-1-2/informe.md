@@ -11,7 +11,7 @@ Las ejecuciones históricas de las entregas originales se conservan.
 | 1 | Secretos | `.env` ignorados | `evidencias/seguridad.json`: búsqueda de secretos locales y patrones conocidos en historia | Verificado con alcance limitado; no garantiza ausencia universal |
 | 2 | Características Jenkins | Información dispersa | `jenkins.md`, plugins y `referencias.md` | Documentado; captura de todos los datos del equipo pendiente |
 | 2 | Credenciales | JCasC creaba `jg-github` | Jenkins build 4 descargó el repositorio privado; `capturas/01-credenciales.png` muestra el identificador | Verificado |
-| 2 | Inicio automático | Se ejecutaba manualmente | `JG-Repuestos-auto` build 2: causa SCM, commit `1f81eb6`; `origen.json` y `capturas/04-build-automatico.png` | Verificado |
+| 2 | Inicio automático | Se ejecutaba manualmente | `JG-Repuestos-auto` build 2: causa SCM, commit `1f81eb6`; `origen.json` y `capturas/04-build-automatico.png` | Cumplido y verificado |
 | 2 | Construcción de dos imágenes | PostgreSQL descargado directamente | Dockerfile propio, imágenes etiquetadas e inspeccionadas; Jenkins 4 y Actions `47689492031` | Verificado |
 | 2 | Pruebas, humo y limpieza | 32 pruebas históricas | Jenkins 4: 32 aprobadas; health, ready y roundtrip; limpieza | Verificado |
 | 2 | Diagrama de CI | Evidencias anteriores incompletas | `flujo.mmd` y `arquitectura.mmd` | Documentado en Mermaid, exportable a imagen |
@@ -46,3 +46,17 @@ Los logs de construcción de imágenes alternativas están en `evidencias/`.
 Las capturas de GitHub Actions del panel gráfico se deben tomar abriendo los
 enlaces de las ejecuciones en la pestaña Actions; los archivos JSON conservan
 respuestas reales de la API y los artefactos descargados.
+
+## Capturas que faltan
+
+- En GitHub, abrir [Actions del commit final](https://github.com/JesusGalvis05/Repuestos_SAS/actions/runs/47691822696)
+  y capturar la pantalla del trabajo aprobado y su commit.
+- En Docker Desktop, abrir **Containers**, desplegar `jg-repuestos` y capturar
+  los contenedores `api` y `db` saludables. Los comandos reales están registrados
+  en `evidencias/docker-ps.txt` y `docker-compose-ps.txt`.
+- Para el diagrama, abrir `flujo.mmd` o `arquitectura.mmd` en un visor Mermaid y
+  exportarlo como SVG o PNG para incorporarlo al documento académico.
+
+El build manual final de Jenkins #5 ejecutó el commit `12dbdbe`, aprobó 32
+pruebas y utilizó el identificador `jenkins-jg-repuestos-5`. Los identificadores
+de las imágenes y el XML se encuentran en `evidencias/jenkins/JG-Repuestos/5/`.
