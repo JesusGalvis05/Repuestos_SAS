@@ -1,5 +1,5 @@
 # Alternativa con frontend incluido; la entrega académica usa backend/Dockerfile.
-FROM node:24-alpine AS frontend
+FROM node:24.13.1-alpine3.23 AS frontend
 WORKDIR /web
 COPY frontend/package.json frontend/package-lock.json ./
 RUN npm ci

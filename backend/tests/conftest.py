@@ -23,7 +23,7 @@ def postgres_url():
     elif os.environ.get("USE_TESTCONTAINERS") == "1":
         from testcontainers.postgres import PostgresContainer
 
-        with PostgresContainer("postgres:17", driver="psycopg") as postgres:
+        with PostgresContainer("postgres:17.11-bookworm", driver="psycopg") as postgres:
             yield postgres.get_connection_url()
     else:
         pytest.skip("Defina TEST_DATABASE_URL o USE_TESTCONTAINERS=1 para PostgreSQL real")
