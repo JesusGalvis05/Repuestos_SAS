@@ -8,7 +8,7 @@ pipeline {
         buildDiscarder(logRotator(numToKeepStr: '15', artifactNumToKeepStr: '10'))
     }
     environment {
-        CI_RUN_ID = "jenkins-${BUILD_NUMBER}"
+        CI_RUN_ID = "jenkins-${env.JOB_BASE_NAME.toLowerCase()}-${env.BUILD_NUMBER}"
     }
     stages {
         stage('Pruebas automatizadas') {
