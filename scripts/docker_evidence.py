@@ -138,7 +138,7 @@ def main():
             "Se requieren exactamente dos servicios"
         )
         assert not config["services"]["db"].get("ports"), "db no debe publicar puertos"
-        run("04-postgres-pull", ["docker", "compose", "pull", "db"], timeout=600)
+        run("04-postgres-pull", ["docker", "pull", "postgres:17.11-bookworm"], timeout=600)
         run(
             "05-docker-build",
             [

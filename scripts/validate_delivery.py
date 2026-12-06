@@ -43,7 +43,12 @@ def validate():
     )
     check(
         "PostgreSQL versión específica",
-        re.fullmatch(r"postgres:\d+\.\d+-bookworm", db["image"]) is not None,
+        re.search(
+            r"FROM postgres:\d+\.\d+-bookworm",
+            (ROOT / "postgres/Dockerfile").read_text(),
+        )
+        is not None
+        and db.get("build", {}).get("context") == "./postgres",
     )
     dockerfile = (ROOT / "backend/Dockerfile").read_text(encoding="utf-8")
     check(

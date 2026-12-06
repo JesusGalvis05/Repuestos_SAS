@@ -36,7 +36,9 @@ services:
     cap_drop:
       - ALL
   db:
-    image: postgres:17.11-bookworm
+    image: jg-repuestos-postgres:17.11
+    build:
+      context: ./postgres
     environment:
       POSTGRES_USER: ${POSTGRES_USER:?Ejecute python scripts/configure.py}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Ejecute python scripts/configure.py}
