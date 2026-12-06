@@ -10,7 +10,8 @@
   comprobado en la corrección anterior.
 - GitHub Actions contiene `docker-ci.yml` y `jenkins-parity.yml`, ambos con
   eventos `push` y `pull_request`.
-- No había `.circleci/config.yml` ni etiquetas Git al iniciar esta revisión.
+- No había `.circleci/config.yml` ni etiquetas Git al iniciar esta revisión;
+  la configuración ya fue añadida en la rama `entrega-3`.
 
 ## Decisiones
 

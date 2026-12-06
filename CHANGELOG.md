@@ -1,8 +1,7 @@
 # Historial de cambios
 
-Este archivo resume cambios verificables del repositorio. No se han creado ni
-publicado etiquetas semánticas todavía; la publicación de etiquetas requiere
-revisión y autorización previa.
+Este archivo resume cambios verificables del repositorio. La rama `entrega-3`
+ya fue publicada; no se han creado ni publicado etiquetas semánticas todavía.
 
 ## [Sin publicar] – Entrega final en preparación
 
