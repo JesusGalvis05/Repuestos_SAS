@@ -78,7 +78,11 @@ flowchart LR
 
 La imagen de la API se define en [backend/Dockerfile](backend/Dockerfile), con
 Python `3.12.16-slim-bookworm` y un usuario sin privilegios de administrador.
-La base de datos usa la imagen oficial `postgres:17.11-bookworm`.
+La base de datos se construye con [postgres/Dockerfile](postgres/Dockerfile),
+basado en la imagen oficial `postgres:17.11-bookworm`.
+
+Las verificaciones y ajustes de las entregas 1 y 2 se documentan en
+[correcciones de las entregas](docs/correcciones-entregas-1-2/informe.md).
 
 ## Comprobar la comunicación entre contenedores
 

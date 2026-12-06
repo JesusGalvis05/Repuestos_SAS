@@ -1,0 +1,14 @@
+{
+  "poll": "H/5 * * * *",
+  "branch": "*/mejoras/entregas-1-2",
+  "credential_id": "jg-github",
+  "store": [
+    {
+      "description": "Lectura del repositorio JG Repuestos",
+      "id": "jg-github",
+      "typeName": "Username with password"
+    }
+  ],
+  "manual_build_enabled": true,
+  "source": "API autenticada de Jenkins; solo metadatos"
+}

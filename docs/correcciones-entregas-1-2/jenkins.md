@@ -25,11 +25,13 @@ comparten esos recursos. Fuente: https://www.jenkins.io/doc/book/installing/dock
 | Compose | Plugin incluido en imagen CLI | Orquestación |
 | Git y GitHub | Versión del ejecutable pendiente de comprobar | Control de versiones y repositorio |
 
-En el equipo se comprobó Git 2.55.0 para Windows, Python 3.12.10, Node.js
-24.18.0, Docker Engine 29.9.2 y Docker Compose 5.6.1. La imagen de Jenkins
+En el equipo se comprobó Windows 11 Pro 10.0.26300, Git 2.55.0 para Windows,
+Python 3.12.10, Node.js 24.18.0, Docker Desktop 4.98.0, Docker Engine 29.9.2
+y Docker Compose 5.6.1. La imagen de Jenkins
 ejecuta Temurin Java 21.0.13. La máquina Windows reporta modelo Lenovo 83LK y
-16.890.322.944 bytes de memoria física. La CPU y capacidad del SSD son los
-datos suministrados por el estudiante; no se comprobó la capacidad libre.
+16.890.322.944 bytes de memoria física y procesador Intel Core i7-12650HX. La
+capacidad del SSD es un dato suministrado por el estudiante; no se comprobó
+la capacidad libre.
 
 Las versiones de Windows, Docker Desktop, Git y demás herramientas locales deben
 recogerse en la validación real; una versión declarada no verifica su ejecución.
@@ -59,7 +61,10 @@ Esto no convierte las variables de entorno en un almacén de secretos aislado.
 Referencias oficiales: https://plugins.jenkins.io/configuration-as-code/ y
 https://www.jenkins.io/doc/book/security/credentials/.
 
-El sondeo SCM cada cinco minutos evita abrir Jenkins hacia Internet, pero requiere
+El trabajo `JG-Repuestos-auto` sondea la rama `mejoras/entregas-1-2` cada cinco
+minutos. El trabajo `JG-Repuestos` conserva las ejecuciones anteriores y su botón
+manual, sin sondeo; así no se duplica automáticamente la misma ejecución. El
+sondeo SCM evita abrir Jenkins hacia Internet, pero requiere
 mantener Jenkins, Docker Desktop y acceso a GitHub activos. Un webhook puede
 reaccionar antes, pero requeriría conectividad entrante. La ejecución manual sigue
 disponible. Referencias completas en `referencias.md`.

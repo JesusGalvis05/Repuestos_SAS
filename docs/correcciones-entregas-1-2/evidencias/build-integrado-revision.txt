@@ -1,0 +1,290 @@
+docker : #0 building with "desktop-linux" instance using docker driver
+En línea: 2 Carácter: 1
++ docker build -t jg-repuestos-integrado:revision -f Dockerfile . *> .l ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (#0 building wit...g docker driver:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 717B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/node:24.13.1-alpine3.23
+#2 DONE 0.4s
+
+#3 [auth] library/python:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#4 [internal] load metadata for docker.io/library/python:3.12.16-slim-bookworm
+#4 DONE 0.8s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 452B done
+#5 DONE 0.0s
+
+#6 [stage-1 1/9] FROM 
+docker.io/library/python:3.12.16-slim-bookworm@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64
+#6 DONE 0.0s
+
+#7 [frontend 1/6] FROM 
+docker.io/library/node:24.13.1-alpine3.23@sha256:4f696fbf39f383c1e486030ba6b289a5d9af541642fc78ab197e584a113b9c03
+#7 CACHED
+
+#8 [frontend 2/6] WORKDIR /web
+#8 DONE 0.0s
+
+#9 [internal] load build context
+#9 transferring context: 294.62kB 0.0s done
+#9 DONE 0.0s
+
+#10 [stage-1 2/9] WORKDIR /app
+#10 CACHED
+
+#11 [stage-1 3/9] COPY backend/requirements.lock ./
+#11 CACHED
+
+#12 [frontend 3/6] COPY frontend/package.json frontend/package-lock.json ./
+#12 DONE 0.0s
+
+#13 [stage-1 4/9] RUN pip install --no-cache-dir -r requirements.lock
+#13 1.545 Collecting alembic==1.20.1 (from -r requirements.lock (line 2))
+#13 2.061   Downloading alembic-1.20.1-py3-none-any.whl.metadata (7.3 kB)
+#13 2.175 Collecting annotated-doc==0.0.5 (from -r requirements.lock (line 3))
+#13 2.268   Downloading annotated_doc-0.0.5-py3-none-any.whl.metadata (6.5 kB)
+#13 2.342 Collecting annotated-types==0.8.0 (from -r requirements.lock (line 4))
+#13 2.477   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#13 2.655 Collecting anyio==4.16.0 (from -r requirements.lock (line 5))
+#13 2.852   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#13 2.993 Collecting argon2-cffi==25.1.0 (from -r requirements.lock (line 6))
+#13 3.370   Downloading argon2_cffi-25.1.0-py3-none-any.whl.metadata (4.1 kB)
+#13 3.873 Collecting argon2-cffi-bindings==26.1.0 (from -r requirements.lock (line 7))
+#13 3.959   Downloading 
+argon2_cffi_bindings-26.1.0-cp310-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl.metadata (7.5 kB)
+#13 4.438 Collecting cffi==2.1.1 (from -r requirements.lock (line 8))
+#13 4.518   Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.5 kB)
+#13 4.624 Collecting click==8.5.1 (from -r requirements.lock (line 9))
+#13 4.693   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#13 4.772 Collecting dnspython==2.9.2 (from -r requirements.lock (line 10))
+#13 4.849   Downloading dnspython-2.9.2-py3-none-any.whl.metadata (5.8 kB)
+#13 5.009 Collecting email-validator==2.3.0 (from -r requirements.lock (line 11))
+#13 5.193   Downloading email_validator-2.3.0-py3-none-any.whl.metadata (26 kB)
+#13 5.366 Collecting fastapi==0.162.2 (from -r requirements.lock (line 12))
+#13 5.446   Downloading fastapi-0.162.2-py3-none-any.whl.metadata (27 kB)
+#13 5.734 Collecting greenlet==3.5.6 (from -r requirements.lock (line 13))
+#13 5.805   Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+#13 5.881 Collecting h11==0.16.0 (from -r requirements.lock (line 14))
+#13 5.959   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#13 6.055 Collecting httptools==0.9.0 (from -r requirements.lock (line 15))
+#13 6.125   Downloading 
+httptools-0.9.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (3.5 kB)
+#13 6.202 Collecting idna==3.20 (from -r requirements.lock (line 16))
+#13 6.273   Downloading idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+#13 6.359 Collecting mako==1.4.3 (from -r requirements.lock (line 17))
+#13 6.430   Downloading mako-1.4.3-py3-none-any.whl.metadata (2.9 kB)
+#13 6.542 Collecting markupsafe==3.0.4 (from -r requirements.lock (line 18))
+#13 6.613   Downloading 
+markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#13 6.696 Collecting opentelemetry-api==1.45.2 (from -r requirements.lock (line 19))
+#13 6.767   Downloading opentelemetry_api-1.45.2-py3-none-any.whl.metadata (1.4 kB)
+#13 6.842 Collecting psycopg==3.3.8 (from -r requirements.lock (line 20))
+#13 6.913   Downloading psycopg-3.3.8-py3-none-any.whl.metadata (4.4 kB)
+#13 7.107 Collecting psycopg-binary==3.3.8 (from -r requirements.lock (line 21))
+#13 7.217   Downloading psycopg_binary-3.3.8-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.7 
+kB)
+#13 7.298 Collecting pwdlib==0.3.1 (from -r requirements.lock (line 22))
+#13 7.367   Downloading pwdlib-0.3.1-py3-none-any.whl.metadata (5.6 kB)
+#13 7.439 Collecting pycparser==3.12 (from -r requirements.lock (line 23))
+#13 7.508   Downloading pycparser-3.12-py3-none-any.whl.metadata (9.7 kB)
+#13 7.660 Collecting pydantic==2.14.3 (from -r requirements.lock (line 24))
+#13 7.730   Downloading pydantic-2.14.3-py3-none-any.whl.metadata (141 kB)
+#13 ...
+
+#14 [frontend 4/6] RUN npm ci
+#14 1.852 npm warn deprecated whatwg-encoding@3.1.1: Use @exodus/bytes instead for a more spec-conformant and faster 
+implementation
+#14 8.335 
+#14 8.335 added 258 packages, and audited 265 packages in 8s
+#14 8.335 
+#14 8.335 38 packages are looking for funding
+#14 8.335   run `npm fund` for details
+#14 8.337 
+#14 8.337 1 high severity vulnerability
+#14 8.337 
+#14 8.337 To address all issues, run:
+#14 8.337   npm audit fix
+#14 8.337 
+#14 8.337 Run `npm audit` for details.
+#14 8.339 npm notice
+#14 8.339 npm notice New minor version of npm available! 11.8.0 -> 11.21.3
+#14 8.339 npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.21.3
+#14 8.339 npm notice To update run: npm install -g npm@11.21.3
+#14 8.339 npm notice
+#14 DONE 8.4s
+
+#15 [frontend 5/6] COPY frontend/ ./
+#15 DONE 0.0s
+
+#13 [stage-1 4/9] RUN pip install --no-cache-dir -r requirements.lock
+#13 8.527 Collecting pydantic-core==2.50.4 (from -r requirements.lock (line 25))
+#13 8.598   Downloading pydantic_core-2.50.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (6.6 
+kB)
+#13 8.674 Collecting pydantic-settings==2.16.2 (from -r requirements.lock (line 26))
+#13 8.743   Downloading pydantic_settings-2.16.2-py3-none-any.whl.metadata (4.0 kB)
+#13 8.846 Collecting pyjwt==2.15.1 (from -r requirements.lock (line 27))
+#13 8.918   Downloading pyjwt-2.15.1-py3-none-any.whl.metadata (3.5 kB)
+#13 8.996 Collecting python-dotenv==1.2.4 (from -r requirements.lock (line 28))
+#13 9.068   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+#13 9.163 Collecting pyyaml==6.0.3 (from -r requirements.lock (line 29))
+#13 9.236   Downloading 
+pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.4 kB)
+#13 9.563 Collecting sqlalchemy==2.0.57 (from -r requirements.lock (line 30))
+#13 9.633   Downloading 
+sqlalchemy-2.0.57-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (9.6 kB)
+#13 9.727 Collecting starlette==1.10.0 (from -r requirements.lock (line 31))
+#13 9.796   Downloading starlette-1.10.0-py3-none-any.whl.metadata (6.6 kB)
+#13 9.884 Collecting typing-extensions==4.16.0 (from -r requirements.lock (line 32))
+#13 9.955   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#13 10.03 Collecting typing-inspection==0.4.5 (from -r requirements.lock (line 33))
+#13 10.10   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#13 10.18 Collecting tzdata==2026.6 (from -r requirements.lock (line 34))
+#13 10.25   Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+#13 10.34 Collecting uvicorn==0.54.0 (from -r requirements.lock (line 35))
+#13 10.41   Downloading uvicorn-0.54.0-py3-none-any.whl.metadata (6.6 kB)
+#13 10.54 Collecting watchfiles==1.3.0 (from -r requirements.lock (line 36))
+#13 10.61   Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.9 kB)
+#13 10.78 Collecting websockets==17.4 (from -r requirements.lock (line 37))
+#13 10.85   Downloading 
+websockets-17.4-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (6.3 kB)
+#13 11.02 Downloading alembic-1.20.1-py3-none-any.whl (270 kB)
+#13 11.17 Downloading annotated_doc-0.0.5-py3-none-any.whl (5.3 kB)
+#13 11.24 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#13 11.31 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#13 11.40 Downloading argon2_cffi-25.1.0-py3-none-any.whl (14 kB)
+#13 11.47 Downloading argon2_cffi_bindings-26.1.0-cp310-abi3-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (26 kB)
+#13 11.54 Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
+#13 11.62 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#13 11.71 Downloading dnspython-2.9.2-py3-none-any.whl (360 kB)
+#13 11.85 Downloading email_validator-2.3.0-py3-none-any.whl (35 kB)
+#13 11.92 Downloading fastapi-0.162.2-py3-none-any.whl (151 kB)
+#13 12.01 Downloading greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (621 kB)
+#13 12.10    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 621.4/621.4 kB 7.2 MB/s eta 0:00:00
+#13 12.17 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#13 12.24 Downloading httptools-0.9.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl 
+(552 kB)
+#13 12.32    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 552.8/552.8 kB 6.4 MB/s eta 0:00:00
+#13 12.39 Downloading idna-3.20-py3-none-any.whl (69 kB)
+#13 12.46 Downloading mako-1.4.3-py3-none-any.whl (80 kB)
+#13 12.55 Downloading 
+markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#13 12.62 Downloading opentelemetry_api-1.45.2-py3-none-any.whl (60 kB)
+#13 12.69 Downloading psycopg-3.3.8-py3-none-any.whl (216 kB)
+#13 12.79 Downloading psycopg_binary-3.3.8-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.2 MB)
+#13 13.43    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.2/5.2 MB 8.2 MB/s eta 0:00:00
+#13 13.50 Downloading pwdlib-0.3.1-py3-none-any.whl (9.3 kB)
+#13 13.57 Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+#13 13.64 Downloading pydantic-2.14.3-py3-none-any.whl (494 kB)
+#13 13.76 Downloading pydantic_core-2.50.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
+#13 13.98    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 10.4 MB/s eta 0:00:00
+#13 14.05 Downloading pydantic_settings-2.16.2-py3-none-any.whl (81 kB)
+#13 14.12 Downloading pyjwt-2.15.1-py3-none-any.whl (33 kB)
+#13 14.20 Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+#13 14.27 Downloading pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl 
+(807 kB)
+#13 14.33    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 807.9/807.9 kB 19.9 MB/s eta 0:00:00
+#13 14.40 Downloading 
+sqlalchemy-2.0.57-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (3.5 MB)
+#13 14.80    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.5/3.5 MB 8.8 MB/s eta 0:00:00
+#13 14.86 Downloading starlette-1.10.0-py3-none-any.whl (80 kB)
+#13 14.95 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#13 ...
+
+#16 [frontend 6/6] RUN npm run build
+#16 0.228 
+#16 0.228 > jg-repuestos-web@0.1.0 build
+#16 0.228 > tsc -b && vite build
+#16 0.228 
+#16 3.281 vite v6.4.5 building for production...
+#16 3.348 transforming...
+#16 4.925 node_modules/zod/v4/core/regexes.js (74:0): A comment
+#16 4.925 
+#16 4.925 "/** Anchors a pattern source. The interpolation lives here rather than at the call site because
+#16 4.925  * esbuild will not drop a `@__PURE__` call whose own argument interpolates a variable, but it
+#16 4.925  * will drop `anchor(dateSource)`. Keeping it inline pinned `date` into every bundle. */"
+#16 4.925 
+#16 4.925 in "node_modules/zod/v4/core/regexes.js" contains an annotation that Rollup cannot interpret due to the 
+position of the comment. The comment will be removed to avoid issues.
+#16 4.931 node_modules/zod/v4/core/util.js (400:0): A comment
+#16 4.931 
+#16 4.931 "// Wrapped in a `@__PURE__` IIFE: esbuild never tree-shakes a top-level initializer that contains a member 
+access on `Number`, so the bare object literal survived into every bundle."
+#16 4.931 
+#16 4.931 in "node_modules/zod/v4/core/util.js" contains an annotation that Rollup cannot interpret due to the 
+position of the comment. The comment will be removed to avoid issues.
+#16 6.029 ✓ 1854 modules transformed.
+#16 6.182 rendering chunks...
+#16 6.332 computing gzip size...
+#16 6.358 dist/index.html                        0.57 kB │ gzip:   0.34 kB
+#16 6.358 dist/assets/index-CSQDkdW1.css        21.12 kB │ gzip:   5.68 kB
+#16 6.358 dist/assets/useMutation-CdxATwl3.js    3.16 kB │ gzip:   1.28 kB
+#16 6.358 dist/assets/Login-DOA8ScPv.js          4.71 kB │ gzip:   1.92 kB
+#16 6.358 dist/assets/Home-DXxjnvoN.js           4.95 kB │ gzip:   1.81 kB
+#16 6.358 dist/assets/Profile-CG07raWT.js        5.87 kB │ gzip:   2.38 kB
+#16 6.358 dist/assets/Users-DA3Py0Mq.js          7.95 kB │ gzip:   2.83 kB
+#16 6.358 dist/assets/useQuery-CpfHIWfy.js       9.49 kB │ gzip:   3.37 kB
+#16 6.358 dist/assets/schemas-BAaAIFqC.js      120.76 kB │ gzip:  37.38 kB
+#16 6.359 dist/assets/index-DQ9gC0v6.js        406.23 kB │ gzip: 132.03 kB
+#16 6.359 ✓ built in 3.05s
+#16 DONE 6.6s
+
+#13 [stage-1 4/9] RUN pip install --no-cache-dir -r requirements.lock
+#13 15.02 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#13 15.10 Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+#13 15.21 Downloading uvicorn-0.54.0-py3-none-any.whl (87 kB)
+#13 15.28 Downloading watchfiles-1.3.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (458 kB)
+#13 15.39 Downloading websockets-17.4-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl 
+(226 kB)
+#13 15.50 Installing collected packages: websockets, tzdata, typing-extensions, pyyaml, python-dotenv, pyjwt, 
+pycparser, pwdlib, psycopg-binary, markupsafe, idna, httptools, h11, greenlet, dnspython, click, annotated-types, 
+annotated-doc, uvicorn, typing-inspection, sqlalchemy, pydantic-core, psycopg, opentelemetry-api, mako, 
+email-validator, cffi, anyio, watchfiles, starlette, pydantic, argon2-cffi-bindings, alembic, pydantic-settings, 
+fastapi, argon2-cffi
+#13 17.94 Successfully installed alembic-1.20.1 annotated-doc-0.0.5 annotated-types-0.8.0 anyio-4.16.0 
+argon2-cffi-25.1.0 argon2-cffi-bindings-26.1.0 cffi-2.1.1 click-8.5.1 dnspython-2.9.2 email-validator-2.3.0 
+fastapi-0.162.2 greenlet-3.5.6 h11-0.16.0 httptools-0.9.0 idna-3.20 mako-1.4.3 markupsafe-3.0.4 
+opentelemetry-api-1.45.2 psycopg-3.3.8 psycopg-binary-3.3.8 pwdlib-0.3.1 pycparser-3.12 pydantic-2.14.3 
+pydantic-core-2.50.4 pydantic-settings-2.16.2 pyjwt-2.15.1 python-dotenv-1.2.4 pyyaml-6.0.3 sqlalchemy-2.0.57 
+starlette-1.10.0 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 uvicorn-0.54.0 watchfiles-1.3.0 
+websockets-17.4
+#13 17.95 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the 
+system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment 
+instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want 
+to suppress this warning.
+#13 18.32 
+#13 18.32 [notice] A new release of pip is available: 25.0.1 -> 26.3
+#13 18.32 [notice] To update, run: pip install --upgrade pip
+#13 DONE 18.6s
+
+#17 [stage-1 5/9] COPY backend/app ./app
+#17 DONE 0.0s
+
+#18 [stage-1 6/9] COPY backend/migrations ./migrations
+#18 DONE 0.0s
+
+#19 [stage-1 7/9] COPY backend/alembic.ini ./
+#19 DONE 0.0s
+
+#20 [stage-1 8/9] COPY --from=frontend /web/dist ./web
+#20 DONE 0.0s
+
+#21 [stage-1 9/9] RUN useradd --create-home --uid 10001 jg
+#21 DONE 0.1s
+
+#22 exporting to image
+#22 exporting layers
+#22 exporting layers 0.4s done
+#22 writing image sha256:cae979266e32f1290c6cb8a72b8713f283325bd5cf587eeecd878fa6e880daad done
+#22 naming to docker.io/library/jg-repuestos-integrado:revision done
+#22 DONE 0.4s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/zgyi87tupjonl1r6le2f3o8zo
