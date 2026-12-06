@@ -1,0 +1,57 @@
+version: 2.1
+
+# Ejecución única y secuencial para limitar el consumo de recursos. La imagen
+# publicada solo se intenta en ramas autorizadas y después de humo exitoso.
+jobs:
+  validar-contenedores:
+    machine:
+      image: ubuntu-2404:current
+    resource_class: small
+    environment:
+      CI_RUN_ID: circle-${CIRCLE_BUILD_NUM}
+    steps:
+      - checkout
+      - run:
+          name: Verificar herramientas
+          command: |
+            docker --version
+            docker compose version
+            python3 --version
+      - run:
+          name: Pruebas automatizadas
+          command: python3 scripts/ci_pipeline.py test
+      - run:
+          name: Construir backend y PostgreSQL
+          command: python3 scripts/ci_pipeline.py build
+      - run:
+          name: Prueba de humo y comunicación
+          command: python3 scripts/ci_pipeline.py smoke
+      - run:
+          name: Publicar imágenes en GHCR
+          command: |
+            if [ -z "${CIRCLE_PULL_REQUEST}" ] && { [ "${CIRCLE_BRANCH}" = "entrega-3" ] || [ "${CIRCLE_BRANCH}" = "mejoras/entregas-1-2" ] || [ -n "${CIRCLE_TAG}" ]; }; then
+              test -n "${GHCR_TOKEN}"
+              test -n "${GHCR_OWNER}"
+              echo "${GHCR_TOKEN}" | docker login ghcr.io -u "${GHCR_OWNER}" --password-stdin
+              docker tag "jg-repuestos-ci:${CI_RUN_ID}-runtime" "ghcr.io/${GHCR_OWNER,,}/jg-repuestos-api:${CIRCLE_SHA1}"
+              docker tag "jg-repuestos-ci:${CI_RUN_ID}-postgres" "ghcr.io/${GHCR_OWNER,,}/jg-repuestos-postgres:${CIRCLE_SHA1}"
+              docker push "ghcr.io/${GHCR_OWNER,,}/jg-repuestos-api:${CIRCLE_SHA1}"
+              docker push "ghcr.io/${GHCR_OWNER,,}/jg-repuestos-postgres:${CIRCLE_SHA1}"
+            else
+              echo "Rama no autorizada para publicar imágenes"
+            fi
+      - when:
+          condition: always
+          steps:
+            - store_artifacts:
+                path: ci-results
+                destination: ci-results
+      - run:
+          name: Limpiar recursos temporales
+          command: python3 scripts/ci_pipeline.py cleanup
+          when: always
+
+workflows:
+  entrega-final:
+    jobs:
+      - validar-contenedores

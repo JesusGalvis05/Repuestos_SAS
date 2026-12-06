@@ -1,0 +1,19 @@
+flowchart LR
+  D[Desarrollador] --> P[Commit y push]
+  P --> G[GitHub]
+  G --> J[Jenkins Poll SCM]
+  G --> A[GitHub Actions]
+  G --> C[CircleCI]
+  J --> T1[32 pruebas]
+  A --> T2[32 pruebas]
+  C --> T3[32 pruebas]
+  T1 --> B1[Construir API + PostgreSQL]
+  T2 --> B2[Construir API + PostgreSQL]
+  T3 --> B3[Construir API + PostgreSQL]
+  B1 --> S1[Humo y roundtrip]
+  B2 --> S2[Humo y roundtrip]
+  B3 --> S3[Humo y roundtrip]
+  S3 --> R[Publicar GHCR]
+  T1 -. falla .-> X[Detener etapas]
+  T2 -. falla .-> X
+  T3 -. falla .-> X

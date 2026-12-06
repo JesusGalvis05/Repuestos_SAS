@@ -1,0 +1,9 @@
+flowchart LR
+  U[Usuario] --> FE[Frontend React / Nginx]
+  FE --> API[Backend FastAPI]
+  API --> DB[(PostgreSQL 17.11)]
+  API -. red Docker .- DB
+  API --> J[Jenkins LTS]
+  J --> A[GitHub Actions]
+  J --> C[CircleCI]
+  C --> R[GHCR]
