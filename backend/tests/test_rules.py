@@ -83,3 +83,6 @@ def test_schema_rejects_short_password_blank_name_and_extra_fields():
 def test_only_digests_of_refresh_tokens_are_persisted():
     assert len(token_digest("refresh-secret")) == 64
     assert token_digest("refresh-secret") != token_digest("other-secret")
+
+
+# Validación del flujo de integración continua.
