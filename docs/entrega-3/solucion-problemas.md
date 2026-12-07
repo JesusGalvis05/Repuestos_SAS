@@ -41,7 +41,11 @@ Los cinco primeros ya tienen evidencia en las correcciones anteriores:
   comprobarlas antes de ejecutar las etapas.
 - **Evidencia:** pipeline 2, [registro de pruebas](https://app.circleci.com/pipelines/gh/JesusGalvis05/Repuestos_SAS/2/workflows/d2743507-a2dc-4e89-b08d-f68c6fc5fc99/jobs/2/parallel-runs/0/steps/0-103)
   y configuración `.circleci/config.yml` de esta corrección. La ejecución
-  corregida posterior debe añadirse aquí cuando Work entregue su enlace real.
+  corregida fue el [pipeline 4 exitoso](https://app.circleci.com/pipelines/gh/JesusGalvis05/Repuestos_SAS/4/details?useNewPipelines=true), con `CI_RUN_ID=circle-4`, 32 pruebas, humo, roundtrip, publicación y limpieza aprobados.
+
+El pipeline 3 falló durante la publicación en GHCR. Se conserva como evidencia
+de fallo, pero no se documenta una causa porque no fue identificada en los
+registros disponibles.
 
 Para cada caso completar síntoma, causa, solución, prevención, evidencia y
 commit desde los archivos de `docs/correcciones-entregas-1-2/`.
