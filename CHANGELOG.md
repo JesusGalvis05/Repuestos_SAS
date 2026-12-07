@@ -1,7 +1,7 @@
 # Historial de cambios
 
 Este archivo resume cambios verificables del repositorio. La rama `entrega-3`
-ya fue publicada; no se han creado ni publicado etiquetas semánticas todavía.
+ya fue publicada y las etiquetas anotadas están disponibles en GitHub.
 
 ## [Sin publicar] – Entrega final en preparación
 
@@ -21,18 +21,20 @@ ya fue publicada; no se han creado ni publicado etiquetas semánticas todavía.
 - Evidencias y correcciones: commit `83b1cb7` (`informe de verificaciones`) y
   commits relacionados visibles en el historial de Git.
 
-## Versiones semánticas propuestas (pendientes de autorización)
+## Versiones semánticas publicadas
 
-- `v1.0.0`: primera entrega, Docker y Docker Compose.
-- `v1.1.0`: segunda entrega, Jenkins y GitHub Actions.
-- `v1.1.1`: correcciones de las entregas anteriores.
-- `v1.2.0`: Entrega 3, CircleCI, comparación y publicación GHCR.
+- [`v1.0.0`](https://github.com/JesusGalvis05/Repuestos_SAS/tree/v1.0.0): primera entrega, Docker y Docker Compose. Commit `fbdb11a`.
+- [`v1.1.0`](https://github.com/JesusGalvis05/Repuestos_SAS/tree/v1.1.0): segunda entrega, Jenkins y GitHub Actions. Commit `01158fc`.
+- [`v1.1.1`](https://github.com/JesusGalvis05/Repuestos_SAS/tree/v1.1.1): correcciones de las entregas anteriores. Commit `83b1cb7`.
+- [`v1.2.0`](https://github.com/JesusGalvis05/Repuestos_SAS/tree/v1.2.0): Entrega 3, CircleCI, comparación y publicación GHCR. Commit `a84ec0c`.
 
-No existen etiquetas Git actualmente (`git tag --list` no devuelve resultados).
-No se crearán ni publicarán hasta recibir autorización expresa.
+Comparaciones publicadas:
+
+- [v1.0.0...v1.1.0](https://github.com/JesusGalvis05/Repuestos_SAS/compare/v1.0.0...v1.1.0)
+- [v1.1.0...v1.1.1](https://github.com/JesusGalvis05/Repuestos_SAS/compare/v1.1.0...v1.1.1)
+- [v1.1.1...v1.2.0](https://github.com/JesusGalvis05/Repuestos_SAS/compare/v1.1.1...v1.2.0)
 
 ## Primera y segunda entrega
 
-Las fechas y commits concretos deben enlazarse desde el historial real con
-`git log --format=fuller`. No se asignan versiones retrospectivas hasta revisar
-si existen etiquetas publicadas.
+Las fechas y cambios se obtuvieron del historial real con `git log --format=fuller`.
+No se reescribió el historial ni se utilizaron etiquetas existentes previamente.
