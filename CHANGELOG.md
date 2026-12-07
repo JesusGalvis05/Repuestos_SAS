@@ -3,7 +3,7 @@
 Este archivo resume cambios verificables del repositorio. La rama `entrega-3`
 ya fue publicada y las etiquetas anotadas están disponibles en GitHub.
 
-## [Sin publicar] – Entrega final en preparación
+## [v1.2.0] – Entrega final – 2026-12-07
 
 - Añadida configuración de CircleCI para ejecutar pruebas, construir las dos
   imágenes, realizar humo y conservar artefactos.
@@ -14,7 +14,7 @@ ya fue publicada y las etiquetas anotadas están disponibles en GitHub.
 - Documentación de la comparación de herramientas, mediciones, problemas,
   responsabilidades y sustentación.
 
-## Correcciones de entregas 1 y 2 – 2026-12-06
+## [v1.1.1] – Correcciones de entregas 1 y 2 – 2026-12-06
 
 - Verificada la persistencia de PostgreSQL, el roundtrip API–base de datos,
   Poll SCM, credenciales JCasC, construcción de ambas imágenes y 32 pruebas.
