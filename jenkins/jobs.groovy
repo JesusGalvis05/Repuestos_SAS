@@ -10,7 +10,7 @@ pipelineJob('JG-Repuestos') {
                             credentials('jg-github')
                         }
                     }
-                    branch('*/mejoras/entregas-1-2')
+                    branch('*/entrega-3')
                 }
             }
             scriptPath('Jenkinsfile')
@@ -20,7 +20,7 @@ pipelineJob('JG-Repuestos') {
 }
 
 pipelineJob('JG-Repuestos-auto') {
-    description('Sondea la rama de mejoras y ejecuta el pipeline cuando cambia.')
+    description('Sondea la rama entrega-3 y ejecuta el pipeline cuando cambia.')
     triggers {
         scm('H/5 * * * *')
     }
@@ -34,7 +34,7 @@ pipelineJob('JG-Repuestos-auto') {
                             credentials('jg-github')
                         }
                     }
-                    branch('*/mejoras/entregas-1-2')
+                    branch('*/entrega-3')
                 }
             }
             scriptPath('Jenkinsfile')
